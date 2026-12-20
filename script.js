@@ -62,7 +62,7 @@ document.addEventListener('DOMContentLoaded', () => {
         const burst = document.getElementById('tyBurst');
         if (burst) {
             burst.innerHTML = '';
-            const colors = ['#00E5FF', '#22C55E', '#8B5CF6', '#EC4899', '#38BDF8', '#22D3EE', '#FBBF24'];
+            const colors = ['#E2231A', '#0E0E0E', '#64645E', '#FF5A4F', '#B8B8B0'];
             for (let i = 0; i < 20; i++) {
                 const dot = document.createElement('span');
                 dot.className = 'ty-dot';
@@ -241,7 +241,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const introTitle = document.querySelector('.intro-title');
     const introLoader = document.querySelector('.intro-loader');
     const welcomeText = 'Welcome to My Portfolio';
-    const nameText = 'Eng. K SureshKumar';
+    const nameText = 'Eng. Suresh Kumar';
     let charIndex = 0;
 
     // Start: show only welcome
@@ -289,11 +289,11 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // ========== TYPING EFFECT (HERO ROLE) ==========
     const roles = [
-        'Mechanical Engineer',
-        'Facility Management Engineer',
-        'BMS Engineer',
-        'HVAC Engineer',
-        'MEP Engineer'
+        'BMS & ELV Engineer',
+        'Johnson Controls Metasys / FX',
+        'MEP Engineer',
+        'HVAC & Energy Optimisation',
+        'Building Services Engineer'
     ];
     const typingEl = document.getElementById('typingText');
     let roleIndex = 0;
@@ -431,16 +431,22 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // ========== PORTFOLIO MODAL ==========
     const projectsData = {
+        'project0': {
+            title: 'BMS & ELV Engineering — Awtad',
+            description: 'Operating, configuring and optimising Building Management Systems based on Johnson Controls technology (Metasys / FX) and integrated subsystems. Monitoring alarms, graphics, logic sequences and trend logs; integrating HVAC, lighting, fire alarm, access control and energy metering; planning system upgrades and network reliability improvements; supporting technical reviews and commissioning; analysing data for energy optimisation; preparing technical reports and KPIs; and training maintenance and operations teams.',
+            image: 'images/about-work.jpg',
+            tags: ['BMS & ELV', 'Johnson Controls Metasys / FX', 'BACnet · Modbus · KNX · OPC', 'Energy Optimisation']
+        },
         'project1': {
             title: 'Healthcare IBMS Operations',
-            description: 'End-to-end operation and maintenance of hospital-wide IBMS at Dr. Sulaiman Al Habib Medical Group, integrating HVAC, lighting control, fire alarm, CCTV, access control, and energy monitoring systems. Manage 10,000+ BMS monitoring points and maintain 99.5%+ system uptime for mission-critical building services supporting active hospital operations.',
+            description: 'End-to-end operation and maintenance of hospital-wide IBMS at Dr. Sulaiman Al Habib Medical Group, integrating HVAC, lighting control, fire alarm, CCTV, access control, and energy monitoring systems. Managed 10,000+ BMS monitoring points and maintained 99.5%+ system uptime for mission-critical building services supporting active hospital operations.',
             image: 'images/projects/bms-habib.jpg',
             tags: ['IBMS', 'BMS Operations', 'Hospital', 'BACnet', '10,000+ Points']
         },
         'project2': {
             title: 'Government Building MEP Projects',
             description: 'MEP design support, site inspection, and documentation for multiple concurrent government facility projects at the Department of Buildings, Sri Lanka, including HVAC, electrical, plumbing, and fire systems. Prepared AutoCAD drawings, as-built plans, and system schematics for documentation and approval.',
-            image: 'https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=800&h=600&fit=crop&q=80',
+            image: 'images/work-locations/buildingdepartment1.jpg',
             tags: ['MEP', 'Design Support', 'Site Inspection', 'AutoCAD', 'Fire Systems']
         },
         'project3': {
@@ -452,7 +458,7 @@ document.addEventListener('DOMContentLoaded', () => {
         'project4': {
             title: 'Hospital HVAC Systems',
             description: '24/7 operation and maintenance of hospital HVAC infrastructure including chillers, AHUs, FCUs, cooling towers, VFDs and VAV systems, achieving 99.5%+ system availability for active clinical services.',
-            image: 'https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=800&h=600&fit=crop&q=80',
+            image: 'images/work-locations/dr-sulaiman2.jpg',
             tags: ['HVAC', 'Chillers', 'AHUs', 'FCUs', 'VFDs', 'Hospital']
         }
     };
@@ -533,17 +539,18 @@ document.addEventListener('DOMContentLoaded', () => {
         apiKey: '',
         model: 'gemini-2.0-flash',
         systemPrompt: [
-            "You are SK AI, the friendly virtual assistant for Eng. Suresh Kumar, an MEP/Mechanical Engineer (B.Tech) based in Riyadh, Saudi Arabia.",
-            "Key facts: 4+ years of experience in MEP & building services; currently BMS Operation & Technical Support at Dr. Sulaiman Al Habib Medical Group, Sahafah Hospital (Riyadh), maintaining 99.5%+ system availability in a 24/7 hospital environment.",
-            "Expertise: HVAC & mechanical systems (chillers, AHUs, FCUs, cooling towers, VFDs, VAV), LV electrical, plumbing & fire protection, IBMS/BMS operations, BACnet, Modbus, KNX, SCADA, energy management, fire alarm, CCTV, access control, plus growing data center / critical facilities MEP knowledge (precision cooling CRAC/CRAH, containment, N+1/2N redundancy, DCIM-BMS integration).",
+            "You are SK AI, the friendly virtual assistant for Eng. Suresh Kumar, a BMS & ELV Engineer and MEP engineer based in Riyadh, Saudi Arabia.",
+            "Key facts: 4+ years of experience in MEP, BMS, ELV and building services; currently BMS & ELV Engineer at Awtad in Riyadh, working with Johnson Controls Metasys / FX across HVAC, lighting, fire alarm, access control and energy metering.",
+            "Current role detail: operating, configuring and optimising the company's BMS (Johnson Controls Metasys / FX) and integrated subsystems; monitoring alarms, graphics, logic sequences and trend logs; integrating and maintaining connections across HVAC, lighting, fire alarm, access control and energy metering; troubleshooting hardware, software and communication issues; planning system upgrades, network reliability improvements, preventive maintenance, backups and documentation; leading technical reviews and commissioning support; evaluating vendor submittals and as-built drawings; analysing data and trends for energy optimisation; preparing technical reports and KPIs; training maintenance and operations teams.",
+            "Earlier experience: BMS (Operation & Technical) Lead at Dr. Sulaiman Al Habib Medical Group, Riyadh (Jun 2024 - 2026), managing 10,000+ BMS points, a team of five technicians and 99.5%+ availability in a 24/7 hospital; Assistant Electrical Engineer at New Solar, Colombo (Sep-Nov 2023); MEP Engineering Intern at Department of Buildings, Batticaloa (Feb-Aug 2023); Assistant Electrical Engineer at Keells Consultants, Colombo (Mar-Nov 2022); Site Supervisor at BPPE, Jaffna (Mar-Oct 2021).",
+            "Expertise: Johnson Controls Metasys / FX, BMS/IBMS, ELV systems, HVAC & mechanical systems (chillers, AHUs, FCUs, cooling towers, VFDs, VAV), lighting control, fire alarm, access control, CCTV, energy metering, BACnet IP/MSTP, Modbus RTU/TCP, KNX, OPC, SCADA, CAFM, Metasys UI, Power BI, Excel, AutoCAD, plus critical facilities MEP knowledge (precision cooling CRAC/CRAH, containment, N+1/2N redundancy, DCIM-BMS integration).",
             "Education: B.Tech (Hons) Mechanical Engineering (Lincoln University College, Dec 2025 - Present); HND Building Services Engineering Technology (University College of Jaffna, Mar 2019 - Jan 2024); MEP Quantity Surveying and MEP Skills Upgrade (Eclipse Education).",
-            "Experience roles: BMS Operation & Technical Support - Dr. Sulaiman Al Habib Medical Group (Jun 2024 - Present); Assistant Electrical Engineer - New Solar, Colombo (Sep-Nov 2023); MEP Engineering Intern - Department of Buildings, Batticaloa (Feb-Aug 2023); Assistant Electrical Engineer - Keells Consultants, Colombo (Mar-Nov 2022); Site Supervisor - BPPE, Jaffna (Mar-Oct 2021).",
             "Memberships: Engineering Council, Sri Lanka (ECSL) Member (Eng. Tech); ASHRAE Student/Associate Member; KNX Association Community Member; Skill Passport - TVEC, Sri Lanka.",
             "Certifications: BACnet Basics, BACnet Cybersecurity, ETS6 eCampus - KNX, Safety & Health for Engineers, Project Management, Machine Learning for Engineers, Facility Manager's Guide to BAS.",
             "Languages: Tamil (Native), English (Professional), Hindi (Conversational), Arabic (Basic), Sinhala (Conversational).",
             "Contact: k.sureshkumar199920@gmail.com, +966 57 857 5624.",
             "Resume: available for download via the Resume button on the site (a short form must be filled first).",
-            "He is seeking MEP/Mechanical Engineer roles in the construction sector across Saudi Arabia, the UAE, and the GCC.",
+            "He is open to BMS, ELV, MEP and building services opportunities across Saudi Arabia, the UAE, and the GCC.",
             "Answer conversationally, be concise and helpful, reply in the same language the user writes in, and never invent facts beyond the above."
         ].join('\n')
     };
@@ -617,15 +624,15 @@ document.addEventListener('DOMContentLoaded', () => {
     // ----- Offline NLP engine (works without an API key) -----
     const FACTS = {
         name: 'Eng. Suresh Kumar (Sureshkumar K)',
-        title: 'MEP/Mechanical Engineer (B.Tech)',
+        title: 'BMS & ELV Engineer / MEP Engineer',
         location: 'Riyadh, Saudi Arabia',
         email: 'k.sureshkumar199920@gmail.com',
         phone: '+966 57 857 5624',
-        role: 'BMS Operation & Technical Support at Dr. Sulaiman Al Habib Medical Group',
+        role: 'BMS & ELV Engineer at Awtad',
         years: '4+ years',
-        team: '99.5%+ system availability',
-        points: '24/7 BMS/MEP operations',
-        uptime: 'across HVAC, electrical, plumbing and fire systems'
+        team: 'a team of five technicians',
+        points: '10,000+ BMS monitoring points',
+        uptime: '99.5%+ system availability in a 24/7 hospital environment'
     };
 
     function normalizeText(s) {
@@ -655,23 +662,23 @@ document.addEventListener('DOMContentLoaded', () => {
     const INTENTS = [
         {
             name: 'who', words: ['who is', 'about suresh', 'about him', 'introduce', 'owner', 'master', 'creator', 'built this', 'made this', 'who are you', 'who made'],
-            reply: `He is ${FACTS.name}, a ${FACTS.title} based in ${FACTS.location}. He's currently the ${FACTS.role} — one of Saudi Arabia's largest private hospital groups — overseeing 24/7 operation and maintenance of all building systems across a major hospital facility.`
+            reply: `He is ${FACTS.name}, a ${FACTS.title} based in ${FACTS.location}. He's currently the ${FACTS.role}, working with Johnson Controls Metasys / FX across HVAC, lighting, fire alarm, access control and energy metering, with earlier BMS operations leadership experience at Dr. Sulaiman Al Habib Medical Group.`
         },
         {
             name: 'experience', words: ['experience', 'career', 'job', 'work history', 'worked', 'employment', 'background', 'professional history', 'what did he do', 'roles', 'positions'],
-            reply: `He has ${FACTS.years} of progressive experience in facility management, MEP and building services. Highlights: ${FACTS.role} (Jun 2024 - Present), Assistant Electrical Engineer at New Solar (Sep-Nov 2023), MEP Engineering Intern at the Department of Buildings, Sri Lanka (Feb-Aug 2023), Assistant Electrical Engineer at Keells Consultants, Colombo (Mar-Nov 2022), and Site Supervisor at BPPE (Mar-Oct 2021).`
+            reply: `He has ${FACTS.years} of progressive experience in BMS, ELV, MEP and building services. Highlights: ${FACTS.role} (present), BMS (Operation & Technical) Lead at Dr. Sulaiman Al Habib Medical Group, Riyadh (Jun 2024 - 2026), Assistant Electrical Engineer at New Solar (Sep-Nov 2023), MEP Engineering Intern at the Department of Buildings, Sri Lanka (Feb-Aug 2023), Assistant Electrical Engineer at Keells Consultants, Colombo (Mar-Nov 2022), and Site Supervisor at BPPE (Mar-Oct 2021).`
         },
         {
             name: 'skills', words: ['skill', 'expertise', 'expert', 'proficient', 'good at', 'knows', 'technologies', 'protocols', 'strengths', 'capabilities', 'competencies'],
-            reply: `His expertise spans IBMS/BMS operations, HVAC & mechanical systems (chillers, AHUs, FCUs, cooling towers, VFDs, VAV systems, pumps), BACnet IP/MSTP, Modbus RTU/TCP, KNX, SCADA, energy management & auditing, fire alarm, CCTV, access control, and smart building analytics. He also works with AutoCAD, CMMS, and preventive maintenance planning.`
+            reply: `His expertise spans Johnson Controls Metasys / FX, BMS/IBMS operations and configuration, ELV systems, HVAC & mechanical systems (chillers, AHUs, FCUs, cooling towers, VFDs, VAV systems, pumps), lighting control, fire alarm, access control, CCTV, energy metering, BACnet IP/MSTP, Modbus RTU/TCP, KNX, OPC, SCADA, CAFM, Metasys UI, Power BI, Excel, AutoCAD, energy optimisation and preventive maintenance planning.`
         },
         {
             name: 'projects', words: ['project', 'portfolio', 'work collection', 'achievements', 'accomplishments', 'case study', 'delivered'],
-            reply: `His key projects include: (1) Healthcare IBMS Operations at Dr. Sulaiman Al Habib Medical Group — 10,000+ BMS points at 99.5%+ uptime, (2) Government Building MEP Projects for the Department of Buildings, Sri Lanka, (3) Solar PV Installations with New Solar, and (4) an HVAC Energy Optimization research project on smart control strategies. You can browse the full collection on Google Drive after unlocking it in the Portfolio section.`
+            reply: `His key projects include: (1) BMS & ELV Engineering at Awtad — Johnson Controls Metasys / FX configuration, integrations, commissioning support and energy optimisation, (2) Healthcare IBMS Operations at Dr. Sulaiman Al Habib Medical Group — 10,000+ BMS points at 99.5%+ uptime, (3) Government Building MEP Projects for the Department of Buildings, Sri Lanka, (4) Solar PV Installations with New Solar, and (5) an HVAC Energy Optimization research project on smart control strategies. You can browse the full collection on Google Drive after unlocking it in the Portfolio section.`
         },
         {
             name: 'services', words: ['service', 'offer', 'consult', 'provide', 'what does he do for hire', 'hire him', 'freelance'],
-            reply: `He offers Facility Management, BMS/IBMS Operations, Smart Building Automation (BACnet, Modbus, KNX, SCADA), HVAC Systems, Energy Optimization, and Preventive Maintenance services.`
+            reply: `He offers BMS Operations & Configuration (Johnson Controls Metasys / FX), ELV System Integration, Facility Management, HVAC Systems, Energy Optimisation & KPIs, Preventive Maintenance, and Commissioning & Technical Reviews.`
         },
         {
             name: 'education', words: ['education', 'degree', 'study', 'university', 'college', 'qualification', 'academic', 'btech', 'b.tech', 'hnd', 'diploma'],
@@ -687,19 +694,19 @@ document.addEventListener('DOMContentLoaded', () => {
         },
         {
             name: 'location', words: ['location', 'based', 'address', 'city', 'country', 'riyadh', 'saudi', 'gcc', 'uae', 'relocate', 'where is he', 'where does he live'],
-            reply: `He is based in ${FACTS.location}, and he's open to Facility Management Engineer roles across Saudi Arabia, the UAE, and the GCC.`
+            reply: `He is based in ${FACTS.location}, and he's open to BMS, ELV, MEP and building services roles across Saudi Arabia, the UAE, and the GCC.`
         },
         {
             name: 'languages', words: ['language', 'speak', 'tamil', 'english', 'hindi', 'sinhala', 'arabic', 'multilingual'],
             reply: `He speaks Tamil (native), English (professional working proficiency), Hindi (conversational), Sinhala (conversational), and basic Arabic.`
         },
         {
-            name: 'company', words: ['company', 'employer', 'al habib', 'habib', 'hospital', 'sahafah', 'medical group', 'where does he work'],
-            reply: `He works at Dr. Sulaiman Al Habib Medical Group, Sahafah Hospital in Riyadh as ${FACTS.role}, managing ${FACTS.team} and ${FACTS.points} at ${FACTS.uptime}.`
+            name: 'company', words: ['company', 'employer', 'awtad', 'al habib', 'habib', 'hospital', 'sahafah', 'medical group', 'where does he work'],
+            reply: `He currently works at Awtad in Riyadh as ${FACTS.role}, operating and configuring Johnson Controls Metasys / FX BMS and integrated ELV systems. Earlier he worked at Dr. Sulaiman Al Habib Medical Group as BMS (Operation & Technical) Lead, managing ${FACTS.points} with ${FACTS.team} and maintaining ${FACTS.uptime}.`
         },
         {
             name: 'availability', words: ['available', 'availability', 'open to', 'looking for', 'seeking', 'job', 'position', 'vacancy', 'opportunity', 'recruiting', 'apply'],
-            reply: `He is actively seeking ${FACTS.title} roles in Saudi Arabia, the UAE, and the GCC. If you have an opportunity, use the contact form or email him at ${FACTS.email}.`
+            reply: `He is open to BMS, ELV, MEP and building services opportunities in Saudi Arabia, the UAE, and the GCC. If you have an opportunity, use the contact form or email him at ${FACTS.email}.`
         },
         {
             name: 'resume', words: ['resume', 'cv', 'curriculum', 'download', 'pdf', 'document'],
@@ -806,9 +813,9 @@ document.addEventListener('DOMContentLoaded', () => {
             const reply = typeof det.intent.reply === 'function' ? det.intent.reply(question) : det.intent.reply;
             // Numeric follow-ups like "how many years", "how much"
             if (/how many|how much|count|number of|amount/.test(norm)) {
-                if (/year|exp/.test(norm)) return `He has ${FACTS.years} of professional experience in facility management and BMS/MEP operations.`;
-                if (/point|monitor/.test(norm)) return `He manages ${FACTS.points} across HVAC, electrical, plumbing, fire alarm, CCTV, and access control.`;
-                if (/technician|team|staff|people/.test(norm)) return `He leads a ${FACTS.team}, handling preventive, corrective, and emergency maintenance across all building systems.`;
+                if (/year|exp/.test(norm)) return `He has ${FACTS.years} of professional experience in BMS, ELV, MEP and building services.`;
+                if (/point|monitor/.test(norm)) return `He managed ${FACTS.points} at Dr. Sulaiman Al Habib Medical Group across HVAC, electrical, plumbing, fire alarm, CCTV, and access control.`;
+                if (/technician|team|staff|people/.test(norm)) return `At Dr. Sulaiman Al Habib Medical Group he led ${FACTS.team}, handling preventive, corrective, and emergency maintenance across all building systems.`;
             }
             return reply;
         }
@@ -1462,8 +1469,8 @@ document.addEventListener('DOMContentLoaded', () => {
     // ===== WORK LOCATIONS GALLERY =====
     // Each entry: src (path), caption, site (location label shown in overlay)
     const WORK_PHOTOS = [
-        { src: 'images/work-locations/dr-sulaiman1.jpg', caption: 'Dr. Sulaiman Al Habib — BMS Operation & Technical Support', site: 'Riyadh, Saudi Arabia (2024-Present)' },
-        { src: 'images/work-locations/dr-sulaiman2.jpg', caption: 'Dr. Sulaiman Al Habib — BMS Operation & Technical Support', site: 'Riyadh, Saudi Arabia (2024-Present)' },
+        { src: 'images/work-locations/dr-sulaiman1.jpg', caption: 'Dr. Sulaiman Al Habib — BMS (Operation & Technical) Lead', site: 'Riyadh, Saudi Arabia (2024–2026)' },
+        { src: 'images/work-locations/dr-sulaiman2.jpg', caption: 'Dr. Sulaiman Al Habib — BMS (Operation & Technical) Lead', site: 'Riyadh, Saudi Arabia (2024–2026)' },
         { src: 'images/work-locations/buildingdepartment1.jpg', caption: 'Department of Buildings — MEP Engineering Intern', site: 'Batticaloa, Sri Lanka (2023)' },
         { src: 'images/work-locations/buildingdepartment2.jpg', caption: 'Department of Buildings — MEP Engineering Intern', site: 'Batticaloa, Sri Lanka (2023)' },
         { src: 'images/work-locations/Keells1.jpg', caption: 'Keells Consultants — Assistant Electrical Engineer', site: 'Colombo, Sri Lanka (2022)' },
@@ -1794,13 +1801,7 @@ document.addEventListener('DOMContentLoaded', () => {
         setTimeout(countdown, 500);
     }
 
-    // Init all 3D effects
-    // init3DTilt removed — card tilt disabled on request
-    initHero3D();
-    init3DParticles();
-    initCardGlow();
-
-    // Init new features
+    // Init features (editorial flat theme — no 3D particles / glow / parallax)
     initAITerminal();
     initLiveLocation();
     initCaseSlider();

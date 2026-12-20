@@ -3,9 +3,11 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>K.SureshKumar |MEP Engineer</title>
+    <title>Eng. Sureshkumar — BMS &amp; ELV Engineer | MEP Engineer</title>
+    <meta name="description" content="Portfolio of Eng. Sureshkumar — BMS &amp; ELV Engineer at Awtad, Riyadh. Johnson Controls Metasys/FX, MEP, HVAC, ELV integration and energy optimisation.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="stylesheet" href="style.css">
 </head>
@@ -14,16 +16,23 @@
     <!-- ========== INTRO OVERLAY ========== -->
     <div class="intro-overlay" id="introOverlay">
         <div class="intro-content">
+            <p class="intro-kicker">The Folio · Vol. 04</p>
             <p class="intro-welcome" id="introWelcome"></p>
             <h1 class="intro-name" id="introName"></h1>
-            <p class="intro-title">MEP | Mechanical Engineer (B.Tech) | BMS | HVAC | Critical Facilities</p>
+            <p class="intro-title">BMS &amp; ELV Engineer · MEP Engineer · Johnson Controls Metasys / FX</p>
             <div class="intro-loader"><span></span><span></span><span></span></div>
         </div>
     </div>
 
     <!-- ========== NAVBAR ========== -->
     <nav class="navbar" id="navbar">
-        <a href="#home" class="nav-logo">SK<span>.</span></a>
+        <a href="#home" class="nav-logo" aria-label="Eng. Sureshkumar — home">
+            <span class="logo-mark">S</span>
+            <span class="logo-text">
+                <strong>Eng. Sureshkumar</strong>
+                <small>BMS · ELV · MEP</small>
+            </span>
+        </a>
         <button class="nav-toggle" id="navToggle" aria-label="Menu">
             <span></span><span></span><span></span>
         </button>
@@ -33,65 +42,67 @@
             <li><a href="#education">Education</a></li>
             <li><a href="#experience">Experience</a></li>
             <li><a href="#certifications">Certifications</a></li>
-            <li><a href="#memberships">Memberships &amp; Languages</a></li>
+            <li><a href="#skills">Skills</a></li>
             <li><a href="#portfolio">Portfolio</a></li>
             <li><a href="#contact">Contact</a></li>
         </ul>
     </nav>
 
     <!-- ========== HERO SECTION ========== -->
-    <section id="home" class="hero hero-3d">
-        <div class="hero-bg-slideshow">
-            <div class="hero-slide active" style="background-image: url('https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=1920&h=1080&fit=crop&q=80')"></div>
-            <div class="hero-slide" style="background-image: url('https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=1920&h=1080&fit=crop&q=80')"></div>
-            <div class="hero-slide" style="background-image: url('https://images.unsplash.com/photo-1581092160607-ee22621dd758?w=1920&h=1080&fit=crop&q=80')"></div>
-            <div class="hero-slide" style="background-image: url('https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?w=1920&h=1080&fit=crop&q=80')"></div>
+    <section id="home" class="hero">
+        <div class="hero-bg-slideshow" aria-hidden="true">
+            <div class="hero-slide active" style="background-image: url('images/about-work.jpg')"></div>
         </div>
-        <div class="hero-overlay"></div>
+        <div class="hero-overlay" aria-hidden="true"></div>
+        <div class="hero-grid-lines" aria-hidden="true"></div>
 
-        <div class="hero-container">
-            <!-- Left Content -->
+        <div class="container hero-container">
             <div class="hero-left">
-                <p class="hero-greeting anim-hero" style="--d:0s">Hello, I'm</p>
-                <h1 class="hero-name anim-hero" style="--d:0.15s">K.SURESHKUMAR</h1>
-                <h2 class="hero-role anim-hero" style="--d:0.3s"><span class="typing-text" id="typingText"></span><span class="cursor">|</span></h2>
-                <p class="hero-desc anim-hero" style="--d:0.45s">Mechanical Engineer | MEP Engineer | BMS Engineer | HVAC Engineer | Critical Facilities &amp; Data Center MEP</p>
-                <div class="hero-btns anim-hero" style="--d:0.6s">
-                    <a href="#" class="btn btn-primary btn-3d" onclick="requestAccess('resume'); return false;"><i class="fas fa-download"></i> Resume</a>
-                    <a href="#contact" class="btn btn-outline btn-3d"><i class="fas fa-envelope"></i> Contact Me</a>
+                <div class="hero-masthead anim-hero" style="--d:0s">
+                    <span><i class="mast-dot"></i> Portfolio 2026</span>
+                    <span>Riyadh · 24.7136° N, 46.6753° E</span>
                 </div>
-                <div class="hero-scroll anim-hero" style="--d:0.8s">
-                    <a href="#about" class="scroll-btn" aria-label="Scroll down">
-                        <i class="fas fa-chevron-down"></i>
-                    </a>
+                <p class="hero-greeting anim-hero" style="--d:0.1s">Hello, I&rsquo;m <span>Eng.</span></p>
+                <h1 class="hero-name anim-hero" style="--d:0.2s">
+                    <span class="hero-name-line">Suresh</span>
+                    <span class="hero-name-accent">kumar</span>
+                </h1>
+                <h2 class="hero-role anim-hero" style="--d:0.3s"><span class="typing-text" id="typingText"></span><span class="cursor">|</span></h2>
+                <p class="hero-desc anim-hero" style="--d:0.4s">BMS &amp; ELV Engineer at Awtad, Riyadh — working with Johnson Controls Metasys / FX across HVAC, lighting, fire alarm, access control and energy metering, backed by MEP engineering depth.</p>
+                <div class="hero-btns anim-hero" style="--d:0.5s">
+                    <a href="#" class="btn btn-primary" onclick="requestAccess('resume'); return false;"><i class="fas fa-download"></i> Resume</a>
+                    <a href="#contact" class="btn btn-outline"><i class="fas fa-envelope"></i> Contact Me</a>
+                </div>
+                <div class="hero-stats anim-hero" style="--d:0.6s">
+                    <div><strong>4+</strong><span>Years in MEP &amp; BMS</span></div>
+                    <div><strong>10,000+</strong><span>BMS points managed</span></div>
+                    <div><strong>99.5%+</strong><span>System availability</span></div>
                 </div>
             </div>
 
-            <!-- Right Content -->
             <div class="hero-right">
                 <div class="hero-image-wrapper anim-hero" style="--d:0.3s">
-                    <div class="hero-image-bg"></div>
                     <div class="hero-image">
-                        <img src="Image 1.jpg" alt="K.SURESHKUMAR">
+                        <img src="Image 1.jpg" alt="Eng. Sureshkumar">
                         <div class="profile-lock" id="profileLock" onclick="requestAccess('profile'); return false;">
                             <div class="profile-lock-inner">
                                 <i class="fas fa-lock"></i>
                                 <span>Profile Protected</span>
-                                <button class="btn btn-primary btn-3d"><i class="fas fa-unlock-alt"></i> Unlock Profile</button>
+                                <button class="btn btn-primary"><i class="fas fa-unlock-alt"></i> Unlock Profile</button>
                             </div>
                         </div>
                     </div>
+                    <span class="hero-seal">Eng.<br>2026</span>
                 </div>
 
-                <!-- Side Info Cards -->
                 <div class="side-cards anim-hero" style="--d:0.5s">
                     <div class="side-card">
                         <div class="side-card-icon"><i class="fas fa-user"></i></div>
                         <div>
-                            <h4>Professional Title</h4>
-                            <p>MEP | Mechanical Engineer (B.Tech)</p>
+                            <h4>Current Role</h4>
+                            <p>BMS &amp; ELV Engineer · Awtad</p>
                         </div>
-                        <a href="#about" class="side-card-link"><i class="fas fa-arrow-right"></i></a>
+                        <a href="#experience" class="side-card-link" aria-label="View experience"><i class="fas fa-arrow-right"></i></a>
                     </div>
                     <div class="side-card">
                         <div class="side-card-icon"><i class="fas fa-map-marker-alt"></i></div>
@@ -99,14 +110,14 @@
                             <h4>Location</h4>
                             <p class="live-location"><i class="fas fa-map-marker-alt"></i> Riyadh, Saudi Arabia</p>
                         </div>
-                        <a href="#contact" class="side-card-link"><i class="fas fa-arrow-right"></i></a>
+                        <a href="#contact" class="side-card-link" aria-label="Contact"><i class="fas fa-arrow-right"></i></a>
                     </div>
                 </div>
 
-                <!-- Social Icons -->
                 <div class="hero-social anim-hero" style="--d:0.7s">
                     <a href="https://www.linkedin.com/in/sureshkumar-k-86106a345/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
                     <a href="https://github.com/Suresh199920" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                    <a href="https://suresh199920.github.io/" target="_blank" rel="noopener" aria-label="Main portfolio"><i class="fas fa-globe"></i></a>
                 </div>
             </div>
         </div>
@@ -114,18 +125,14 @@
 
     <!-- ========== ABOUT SECTION ========== -->
     <section id="about" class="section about">
-        <div class="section-bg-icons">
-            <div class="bg-icon"><i class="fas fa-drafting-compass"></i></div>
-            <div class="bg-icon"><i class="fas fa-cogs"></i></div>
-            <div class="bg-icon"><i class="fas fa-brain"></i></div>
-            <div class="bg-icon"><i class="fas fa-bolt"></i></div>
-            <div class="bg-icon"><i class="fas fa-tools"></i></div>
-            <div class="bg-icon"><i class="fas fa-project-diagram"></i></div>
-            <div class="bg-icon"><i class="fas fa-fan"></i></div>
-            <div class="bg-icon"><i class="fas fa-lightbulb"></i></div>
-            <div class="bg-icon"><i class="fas fa-wind"></i></div>
-        </div>
         <div class="container">
+            <div class="section-head">
+                <div>
+                    <p class="section-tag">01 / About Me</p>
+                    <h2 class="section-title">Engineering that keeps<br>buildings <span class="serif-accent">running.</span></h2>
+                </div>
+                <span class="section-folio">Profile · Eng. Sureshkumar</span>
+            </div>
             <div class="about-grid">
                 <div class="about-image anim-scroll fade-left">
                     <div class="about-img-wrapper">
@@ -137,9 +144,17 @@
                     </div>
                 </div>
                 <div class="about-content anim-scroll fade-right">
-                    <p class="section-tag">About Me</p>
-                    <h2 class="section-title">MEP Engineer<br>Building Smart Systems</h2>
-                    <p class="about-text">MEP/Mechanical Engineer with 4+ years of experience across high-rise and building services projects, with practical exposure to HVAC, electrical, BMS, plumbing, and building automation systems in Saudi Arabia and Sri Lanka. Currently managing BMS building services operations at Dr. Sulaiman Al Habib Medical Group in Riyadh — one of Saudi Arabia's largest private hospital groups — maintaining HVAC, electrical, plumbing, fire, CCTV, and access control systems across a large hospital facility at 99.5%+ system availability. Experienced in MEP site coordination, installation supervision, technical documentation, system inspection, testing &amp; commissioning support, troubleshooting, and coordination with contractors and multidisciplinary teams. Skilled in HVAC (chillers, AHUs, FCUs, VAVs, VFDs, chilled-water systems), BMS-integrated controls (BACnet, Modbus, KNX, SCADA), LV electrical, plumbing, and fire protection — with growing expertise in critical-facility environments, including data center MEP principles: precision cooling (CRAC/CRAH), redundancy architectures (N+1/2N), environmental monitoring, and DCIM-BMS integration. Holds a Certified MEP Quantity Surveyor credential with additional qualifications in Project Management and MEP Engineering, and is currently pursuing a B.Tech (Hons) in Mechanical Engineering.</p>
+                    <p class="about-text about-lead">I am an MEP and building services engineer with 4+ years of experience across BMS, ELV, MEP and building services projects in Saudi Arabia and Sri Lanka. My work sits where mechanical systems, controls and daily operations meet — HVAC plants, LV electrical distribution, plumbing, fire protection, extra-low-voltage systems and the BMS/IBMS layer that ties them together.</p>
+                    <p class="about-text">Currently I work as <strong>BMS &amp; ELV Engineer at Awtad in Riyadh</strong>, responsible for operating, configuring and optimising the company&rsquo;s Building Management System based on Johnson Controls technology (Metasys / FX) and its integrated subsystems. I monitor alarms, graphics, logic sequences and trend logs; integrate and maintain connections across HVAC, lighting, fire alarm, access control and energy metering; and troubleshoot hardware, software and communication issues. I also plan and support system upgrades, network reliability improvements, preventive maintenance, backups and documentation, lead technical reviews and commissioning support, evaluate vendor submittals and as-built drawings, analyse data and trends for energy optimisation, prepare technical reports and KPIs, and train maintenance and operations teams on BMS functionality and safety procedures.</p>
+                    <p class="about-text">Earlier, I worked at <strong>Dr. Sulaiman Al Habib Medical Group in Riyadh as BMS (Operation &amp; Technical) Lead</strong>, managing BMS/IBMS operations for a 24/7 hospital covering 10,000+ monitoring points, guiding a team of five technicians, and keeping critical systems above 99.5% availability through alarm and fault management, trend analysis, chiller and VFD optimisation and preventive maintenance. I also worked as Assistant Electrical Engineer at New Solar in Colombo on solar PV design, installation, commissioning and energy assessments, and as MEP Engineering Intern at the Department of Buildings in Batticaloa supporting HVAC, electrical, plumbing, fire and CCTV works. My technical toolkit covers BACnet, Modbus, KNX and OPC protocols, Metasys UI, SCADA/CAFM platforms and reporting in Excel and Power BI.</p>
+                    <p class="about-text">Alongside engineering practice, I am pursuing a B.Tech (Hons) in Mechanical Engineering at Lincoln University College and building a research practice around smart HVAC, IoT-enabled building management and energy efficiency.</p>
+                    <div class="about-tags">
+                        <span class="tag">Johnson Controls Metasys / FX</span>
+                        <span class="tag">BMS &amp; ELV</span>
+                        <span class="tag">MEP &amp; HVAC</span>
+                        <span class="tag">Energy Optimisation</span>
+                        <span class="tag">Commissioning</span>
+                    </div>
                 </div>
             </div>
         </div>
@@ -147,64 +162,45 @@
 
     <!-- ========== EDUCATION SECTION ========== -->
     <section id="education" class="section education">
-        <div class="section-bg-icons">
-            <div class="bg-icon"><i class="fas fa-graduation-cap"></i></div>
-            <div class="bg-icon"><i class="fas fa-book"></i></div>
-            <div class="bg-icon"><i class="fas fa-certificate"></i></div>
-            <div class="bg-icon"><i class="fas fa-award"></i></div>
-            <div class="bg-icon"><i class="fas fa-user-graduate"></i></div>
-            <div class="bg-icon"><i class="fas fa-scroll"></i></div>
-            <div class="bg-icon"><i class="fas fa-temperature-low"></i></div>
-            <div class="bg-icon"><i class="fas fa-thermometer-half"></i></div>
-            <div class="bg-icon"><i class="fas fa-microchip"></i></div>
-        </div>
         <div class="container">
-            <p class="section-tag center">My Background</p>
-            <h2 class="section-title center">Education</h2>
+            <div class="section-head center">
+                <div>
+                    <p class="section-tag center">02 / My Background</p>
+                    <h2 class="section-title center">Education</h2>
+                </div>
+            </div>
             <div class="education-grid">
-                <div class="education-card tilt-3d card-glow anim-scroll fade-up" style="--d:0s">
-                    <div class="tilt-3d-inner">
-                        <div class="edu-header">
-                            <h3>Bachelor of Technology (B.Tech) – Mechanical Engineering</h3>
-                            <span class="edu-years">Dec 2025 - Present</span>
-                        </div>
-                        <p class="edu-institution">Lincoln University College</p>
-                        <p class="edu-desc">Pursuing B.Tech in Mechanical Engineering to deepen system design and analytical capabilities.</p>
+                <div class="education-card card-glow anim-scroll fade-up" style="--d:0s">
+                    <div class="edu-header">
+                        <h3>Bachelor of Technology (B.Tech) – Mechanical Engineering</h3>
+                        <span class="edu-years">Dec 2025 – Present</span>
                     </div>
-                    <div class="tilt-3d-glow"></div>
+                    <p class="edu-institution">Lincoln University College</p>
+                    <p class="edu-desc">Pursuing B.Tech in Mechanical Engineering to deepen system design and analytical capabilities.</p>
                 </div>
-                <div class="education-card tilt-3d card-glow anim-scroll fade-up" style="--d:0.1s">
-                    <div class="tilt-3d-inner">
-                        <div class="edu-header">
-                            <h3><a href="https://drive.google.com/file/d/1OgjVjrFgTez_2i_-Yts0HKiMCg3TbF3n/view?usp=sharing" target="_blank" rel="noopener" data-cert-link data-title="HND in Building Services Engineering Technology">HND – Building Services Engineering Technology</a></h3>
-                            <span class="edu-years">Mar 2019 - Jan 2024</span>
-                        </div>
-                        <p class="edu-institution">University College of Jaffna</p>
-                        <p class="edu-desc">Higher National Diploma focused on building services, MEP and HVAC engineering.</p>
+                <div class="education-card card-glow anim-scroll fade-up" style="--d:0.1s">
+                    <div class="edu-header">
+                        <h3><a href="https://drive.google.com/file/d/1OgjVjrFgTez_2i_-Yts0HKiMCg3TbF3n/view?usp=sharing" target="_blank" rel="noopener" data-cert-link data-title="HND in Building Services Engineering Technology">HND – Building Services Engineering Technology</a></h3>
+                        <span class="edu-years">Mar 2019 – Jan 2024</span>
                     </div>
-                    <div class="tilt-3d-glow"></div>
+                    <p class="edu-institution">University College of Jaffna</p>
+                    <p class="edu-desc">Higher National Diploma focused on building services, MEP and HVAC engineering.</p>
                 </div>
-                <div class="education-card tilt-3d card-glow anim-scroll fade-up" style="--d:0.2s">
-                    <div class="tilt-3d-inner">
-                        <div class="edu-header">
-                            <h3>Certificate – MEP Quantity Surveying</h3>
-                            <span class="edu-years">Jun 2024 - Sep 2024</span>
-                        </div>
-                        <p class="edu-institution">Eclipse Education</p>
-                        <p class="edu-desc">Certified in MEP quantity surveying, cost estimation and BOQ preparation.</p>
+                <div class="education-card card-glow anim-scroll fade-up" style="--d:0.2s">
+                    <div class="edu-header">
+                        <h3>Certificate – MEP Quantity Surveying</h3>
+                        <span class="edu-years">Jun 2024 – Sep 2024</span>
                     </div>
-                    <div class="tilt-3d-glow"></div>
+                    <p class="edu-institution">Eclipse Education</p>
+                    <p class="edu-desc">Certified in MEP quantity surveying, cost estimation and BOQ preparation.</p>
                 </div>
-                <div class="education-card tilt-3d card-glow anim-scroll fade-up" style="--d:0.3s">
-                    <div class="tilt-3d-inner">
-                        <div class="edu-header">
-                            <h3>Skills Upgrade – MEP Engineering</h3>
-                            <span class="edu-years">Aug 2025</span>
-                        </div>
-                        <p class="edu-institution">Eclipse Education</p>
-                        <p class="edu-desc">Advanced skills upgrade in modern MEP engineering practices and technologies.</p>
+                <div class="education-card card-glow anim-scroll fade-up" style="--d:0.3s">
+                    <div class="edu-header">
+                        <h3>Skills Upgrade – MEP Engineering</h3>
+                        <span class="edu-years">Aug 2025</span>
                     </div>
-                    <div class="tilt-3d-glow"></div>
+                    <p class="edu-institution">Eclipse Education</p>
+                    <p class="edu-desc">Advanced skills upgrade in modern MEP engineering practices and technologies.</p>
                 </div>
             </div>
         </div>
@@ -212,108 +208,77 @@
 
     <!-- ========== LICENSES & CERTIFICATIONS SECTION ========== -->
     <section id="certifications" class="section certifications">
-        <div class="section-bg-icons">
-            <div class="bg-icon"><i class="fas fa-certificate"></i></div>
-            <div class="bg-icon"><i class="fas fa-award"></i></div>
-            <div class="bg-icon"><i class="fas fa-ribbon"></i></div>
-            <div class="bg-icon"><i class="fas fa-id-badge"></i></div>
-            <div class="bg-icon"><i class="fas fa-medal"></i></div>
-            <div class="bg-icon"><i class="fas fa-check-circle"></i></div>
-            <div class="bg-icon"><i class="fas fa-leaf"></i></div>
-            <div class="bg-icon"><i class="fas fa-plug"></i></div>
-            <div class="bg-icon"><i class="fas fa-microchip"></i></div>
-        </div>
         <div class="container">
-            <p class="section-tag center">Credentials</p>
-            <h2 class="section-title center">Licenses & Certifications</h2>
+            <div class="section-head center">
+                <div>
+                    <p class="section-tag center">03 / Credentials</p>
+                    <h2 class="section-title center">Licenses &amp; Certifications</h2>
+                </div>
+            </div>
             <div class="education-grid">
-                <div class="education-card tilt-3d card-glow anim-scroll fade-up" style="--d:0s">
-                    <div class="tilt-3d-inner">
-                        <div class="edu-header">
-                            <h3><a href="https://drive.google.com/file/d/18h5Wozl0Y0eGkp0CCDMUvzf8TPs15rBb/view?usp=sharing" target="_blank" rel="noopener" data-cert-link data-title="BACnet Basics">BACnet Basics</a></h3>
-                            <span class="edu-years">2024</span>
-                        </div>
-                        <p class="edu-institution">BACnet International</p>
-                        <p class="edu-desc">Foundation certification in the BACnet building automation protocol.</p>
+                <div class="education-card card-glow anim-scroll fade-up" style="--d:0s">
+                    <div class="edu-header">
+                        <h3><a href="https://drive.google.com/file/d/18h5Wozl0Y0eGkp0CCDMUvzf8TPs15rBb/view?usp=sharing" target="_blank" rel="noopener" data-cert-link data-title="BACnet Basics">BACnet Basics</a></h3>
+                        <span class="edu-years">2024</span>
                     </div>
-                    <div class="tilt-3d-glow"></div>
+                    <p class="edu-institution">BACnet International</p>
+                    <p class="edu-desc">Foundation certification in the BACnet building automation protocol.</p>
                 </div>
-                <div class="education-card tilt-3d card-glow anim-scroll fade-up" style="--d:0.1s">
-                    <div class="tilt-3d-inner">
-                        <div class="edu-header">
-                            <h3><a href="https://drive.google.com/file/d/1pvhSqeFZq6gnTmcW6N8lKJm9HL99M5eD/view?usp=sharing" target="_blank" rel="noopener" data-cert-link data-title="BACnet Cybersecurity">BACnet Cybersecurity</a></h3>
-                            <span class="edu-years">2024</span>
-                        </div>
-                        <p class="edu-institution">BACnet International</p>
-                        <p class="edu-desc">Security best practices for BACnet building automation networks.</p>
+                <div class="education-card card-glow anim-scroll fade-up" style="--d:0.05s">
+                    <div class="edu-header">
+                        <h3><a href="https://drive.google.com/file/d/1pvhSqeFZq6gnTmcW6N8lKJm9HL99M5eD/view?usp=sharing" target="_blank" rel="noopener" data-cert-link data-title="BACnet Cybersecurity">BACnet Cybersecurity</a></h3>
+                        <span class="edu-years">2024</span>
                     </div>
-                    <div class="tilt-3d-glow"></div>
+                    <p class="edu-institution">BACnet International</p>
+                    <p class="edu-desc">Security best practices for BACnet building automation networks.</p>
                 </div>
-                <div class="education-card tilt-3d card-glow anim-scroll fade-up" style="--d:0.2s">
-                    <div class="tilt-3d-inner">
-                        <div class="edu-header">
-                            <h3><a href="https://drive.google.com/file/d/1dIin__TrbMLSd2sDge21iNjDWXgETbdc/view?usp=sharing" target="_blank" rel="noopener" data-cert-link data-title="ETS6 eCampus – KNX">ETS6 eCampus – KNX</a></h3>
-                            <span class="edu-years">2025</span>
-                        </div>
-                        <p class="edu-institution">KNX Association</p>
-                        <p class="edu-desc">Certified in KNX building automation design and configuration via ETS6.</p>
+                <div class="education-card card-glow anim-scroll fade-up" style="--d:0.1s">
+                    <div class="edu-header">
+                        <h3><a href="https://drive.google.com/file/d/1dIin__TrbMLSd2sDge21iNjDWXgETbdc/view?usp=sharing" target="_blank" rel="noopener" data-cert-link data-title="ETS6 eCampus – KNX">ETS6 eCampus – KNX</a></h3>
+                        <span class="edu-years">2025</span>
                     </div>
-                    <div class="tilt-3d-glow"></div>
+                    <p class="edu-institution">KNX Association</p>
+                    <p class="edu-desc">Certified in KNX building automation design and configuration via ETS6.</p>
                 </div>
-                <div class="education-card tilt-3d card-glow anim-scroll fade-up" style="--d:0.3s">
-                    <div class="tilt-3d-inner">
-                        <div class="edu-header">
-                            <h3>MEP Quantity Surveying</h3>
-                            <span class="edu-years">2024</span>
-                        </div>
-                        <p class="edu-institution">Eclipse Education</p>
-                        <p class="edu-desc">MEP cost estimation and quantity surveying certification.</p>
+                <div class="education-card card-glow anim-scroll fade-up" style="--d:0.15s">
+                    <div class="edu-header">
+                        <h3>MEP Quantity Surveying</h3>
+                        <span class="edu-years">2024</span>
                     </div>
-                    <div class="tilt-3d-glow"></div>
+                    <p class="edu-institution">Eclipse Education</p>
+                    <p class="edu-desc">MEP cost estimation and quantity surveying certification.</p>
                 </div>
-                <div class="education-card tilt-3d card-glow anim-scroll fade-up" style="--d:0.4s">
-                    <div class="tilt-3d-inner">
-                        <div class="edu-header">
-                            <h3><a href="https://drive.google.com/file/d/197IX7fvotiA2AIy4R1uFKxNTpp1Vyase/view?usp=sharing" target="_blank" rel="noopener" data-cert-link data-title="Safety & Health for Engineers">Safety &amp; Health for Engineers</a></h3>
-                            <span class="edu-years">2024</span>
-                        </div>
-                        <p class="edu-institution">Professional Training</p>
-                        <p class="edu-desc">Occupational safety and health principles for engineering practice.</p>
+                <div class="education-card card-glow anim-scroll fade-up" style="--d:0.2s">
+                    <div class="edu-header">
+                        <h3><a href="https://drive.google.com/file/d/197IX7fvotiA2AIy4R1uFKxNTpp1Vyase/view?usp=sharing" target="_blank" rel="noopener" data-cert-link data-title="Safety & Health for Engineers">Safety &amp; Health for Engineers</a></h3>
+                        <span class="edu-years">2024</span>
                     </div>
-                    <div class="tilt-3d-glow"></div>
+                    <p class="edu-institution">Professional Training</p>
+                    <p class="edu-desc">Occupational safety and health principles for engineering practice.</p>
                 </div>
-                <div class="education-card tilt-3d card-glow anim-scroll fade-up" style="--d:0.5s">
-                    <div class="tilt-3d-inner">
-                        <div class="edu-header">
-                            <h3><a href="https://drive.google.com/file/d/16YjLgyZ5Z61Naa88u0iD8GNP9gLBg09n/view?usp=sharing" target="_blank" rel="noopener" data-cert-link data-title="Project Management Webinar">Project Management Webinar</a></h3>
-                            <span class="edu-years">2024</span>
-                        </div>
-                        <p class="edu-institution">Professional Training</p>
-                        <p class="edu-desc">Project management fundamentals for engineering projects.</p>
+                <div class="education-card card-glow anim-scroll fade-up" style="--d:0.25s">
+                    <div class="edu-header">
+                        <h3><a href="https://drive.google.com/file/d/16YjLgyZ5Z61Naa88u0iD8GNP9gLBg09n/view?usp=sharing" target="_blank" rel="noopener" data-cert-link data-title="Project Management Webinar">Project Management Webinar</a></h3>
+                        <span class="edu-years">2024</span>
                     </div>
-                    <div class="tilt-3d-glow"></div>
+                    <p class="edu-institution">Professional Training</p>
+                    <p class="edu-desc">Project management fundamentals for engineering projects.</p>
                 </div>
-                <div class="education-card tilt-3d card-glow anim-scroll fade-up" style="--d:0.6s">
-                    <div class="tilt-3d-inner">
-                        <div class="edu-header">
-                            <h3><a href="https://drive.google.com/file/d/1RTnOp-zTxgunOeUN_2ebtKE8k_lYsuv_/view?usp=sharing" target="_blank" rel="noopener" data-cert-link data-title="Machine Learning for Engineers">Machine Learning for Engineers</a></h3>
-                            <span class="edu-years">2025</span>
-                        </div>
-                        <p class="edu-institution">Professional Training</p>
-                        <p class="edu-desc">Machine learning fundamentals applied to engineering and building systems.</p>
+                <div class="education-card card-glow anim-scroll fade-up" style="--d:0.3s">
+                    <div class="edu-header">
+                        <h3><a href="https://drive.google.com/file/d/1RTnOp-zTxgunOeUN_2ebtKE8k_lYsuv_/view?usp=sharing" target="_blank" rel="noopener" data-cert-link data-title="Machine Learning for Engineers">Machine Learning for Engineers</a></h3>
+                        <span class="edu-years">2025</span>
                     </div>
-                    <div class="tilt-3d-glow"></div>
+                    <p class="edu-institution">Professional Training</p>
+                    <p class="edu-desc">Machine learning fundamentals applied to engineering and building systems.</p>
                 </div>
-                <div class="education-card tilt-3d card-glow anim-scroll fade-up" style="--d:0.7s">
-                    <div class="tilt-3d-inner">
-                        <div class="edu-header">
-                            <h3><a href="https://drive.google.com/file/d/1_hkJCDwNstPD4VHrz8HPTNHclMPgOTkq/view?usp=sharing" target="_blank" rel="noopener" data-cert-link data-title="Facility Manager's guide to BAS">Facility Manager's guide to BAS</a></h3>
-                            <span class="edu-years">2025</span>
-                        </div>
-                        <p class="edu-institution">Professional Training</p>
-                        <p class="edu-desc">Practical guide to building automation systems for facility management.</p>
+                <div class="education-card card-glow anim-scroll fade-up" style="--d:0.35s">
+                    <div class="edu-header">
+                        <h3><a href="https://drive.google.com/file/d/1_hkJCDwNstPD4VHrz8HPTNHclMPgOTkq/view?usp=sharing" target="_blank" rel="noopener" data-cert-link data-title="Facility Manager's guide to BAS">Facility Manager&rsquo;s guide to BAS</a></h3>
+                        <span class="edu-years">2025</span>
                     </div>
-                    <div class="tilt-3d-glow"></div>
+                    <p class="edu-institution">Professional Training</p>
+                    <p class="edu-desc">Practical guide to building automation systems for facility management.</p>
                 </div>
             </div>
         </div>
@@ -321,42 +286,32 @@
 
     <!-- ========== MEMBERSHIPS & LANGUAGES SECTION ========== -->
     <section id="memberships" class="section memberships">
-        <div class="section-bg-icons">
-            <div class="bg-icon"><i class="fas fa-users"></i></div>
-            <div class="bg-icon"><i class="fas fa-award"></i></div>
-            <div class="bg-icon"><i class="fas fa-id-badge"></i></div>
-            <div class="bg-icon"><i class="fas fa-globe-asia"></i></div>
-            <div class="bg-icon"><i class="fas fa-comments"></i></div>
-            <div class="bg-icon"><i class="fas fa-language"></i></div>
-        </div>
         <div class="container">
-            <p class="section-tag center">Affiliations</p>
-            <h2 class="section-title center">Professional Memberships &amp; Languages</h2>
-            <div class="memb-lang-grid">
-                <div class="education-card tilt-3d card-glow anim-scroll fade-left" style="--d:0s">
-                    <div class="tilt-3d-inner">
-                        <h3><i class="fas fa-users"></i> Professional Memberships</h3>
-                        <ul class="credential-list">
-                            <li><span class="credential-body">Engineering Council, Sri Lanka (ECSL) — Member (Eng. Tech)</span></li>
-                            <li><span class="credential-body">ASHRAE — Student / Associate Member</span></li>
-                            <li><span class="credential-body">KNX Association — Community Member</span></li>
-                            <li><span class="credential-body">Skill Passport — TVEC, Sri Lanka</span></li>
-                        </ul>
-                    </div>
-                    <div class="tilt-3d-glow"></div>
+            <div class="section-head center">
+                <div>
+                    <p class="section-tag center">04 / Affiliations</p>
+                    <h2 class="section-title center">Professional Memberships &amp; Languages</h2>
                 </div>
-                <div class="education-card tilt-3d card-glow anim-scroll fade-right" style="--d:0.1s">
-                    <div class="tilt-3d-inner">
-                        <h3><i class="fas fa-language"></i> Languages</h3>
-                        <ul class="credential-list">
-                            <li><span class="credential-body">Tamil — Native</span></li>
-                            <li><span class="credential-body">English — Professional Working Proficiency</span></li>
-                            <li><span class="credential-body">Hindi — Conversational</span></li>
-                            <li><span class="credential-body">Arabic — Basic</span></li>
-                            <li><span class="credential-body">Sinhala — Conversational</span></li>
-                        </ul>
-                    </div>
-                    <div class="tilt-3d-glow"></div>
+            </div>
+            <div class="memb-lang-grid">
+                <div class="education-card card-glow anim-scroll fade-left" style="--d:0s">
+                    <h3><i class="fas fa-users"></i> Professional Memberships</h3>
+                    <ul class="credential-list">
+                        <li><span class="credential-body">Engineering Council, Sri Lanka (ECSL) — Member (Eng. Tech)</span></li>
+                        <li><span class="credential-body">ASHRAE — Student / Associate Member</span></li>
+                        <li><span class="credential-body">KNX Association — Community Member</span></li>
+                        <li><span class="credential-body">Skill Passport — TVEC, Sri Lanka</span></li>
+                    </ul>
+                </div>
+                <div class="education-card card-glow anim-scroll fade-right" style="--d:0.1s">
+                    <h3><i class="fas fa-language"></i> Languages</h3>
+                    <ul class="credential-list">
+                        <li><span class="credential-body">Tamil — Native</span></li>
+                        <li><span class="credential-body">English — Professional Working Proficiency</span></li>
+                        <li><span class="credential-body">Hindi — Conversational</span></li>
+                        <li><span class="credential-body">Arabic — Basic</span></li>
+                        <li><span class="credential-body">Sinhala — Conversational</span></li>
+                    </ul>
                 </div>
             </div>
         </div>
@@ -364,28 +319,37 @@
 
     <!-- ========== EXPERIENCE SECTION ========== -->
     <section id="experience" class="section experience">
-        <div class="section-bg-icons">
-            <div class="bg-icon"><i class="fas fa-building"></i></div>
-            <div class="bg-icon"><i class="fas fa-hard-hat"></i></div>
-            <div class="bg-icon"><i class="fas fa-wrench"></i></div>
-            <div class="bg-icon"><i class="fas fa-cogs"></i></div>
-            <div class="bg-icon"><i class="fas fa-clipboard-list"></i></div>
-            <div class="bg-icon"><i class="fas fa-users-cog"></i></div>
-            <div class="bg-icon"><i class="fas fa-fan"></i></div>
-            <div class="bg-icon"><i class="fas fa-snowflake"></i></div>
-            <div class="bg-icon"><i class="fas fa-plug"></i></div>
-        </div>
         <div class="container">
-            <p class="section-tag center">My Journey</p>
-            <h2 class="section-title center">Work Experience</h2>
+            <div class="section-head">
+                <div>
+                    <p class="section-tag">05 / My Journey</p>
+                    <h2 class="section-title">Work Experience</h2>
+                </div>
+                <span class="section-folio">BMS · ELV · MEP</span>
+            </div>
             <div class="timeline">
                 <div class="timeline-item anim-scroll fade-left" style="--d:0s">
                     <div class="timeline-dot"></div>
                     <div class="timeline-content">
-                        <span class="timeline-date">Jun 2024 - Present</span>
-                        <h3>BMS Operation &amp; Technical Support</h3>
+                        <span class="timeline-date">Present · Riyadh, Saudi Arabia</span>
+                        <h3>BMS &amp; ELV Engineer</h3>
+                        <h4>Awtad</h4>
+                        <p>Responsible for operating, configuring and optimising the company&rsquo;s Building Management System based on <strong>Johnson Controls technology (Metasys / FX)</strong> and its integrated subsystems. Monitor alarms, graphics, logic sequences and trend logs; integrate and maintain connections across HVAC, lighting, fire alarm, access control and energy metering; plan and implement system upgrades, enhancements and network reliability improvements; troubleshoot hardware, software and communication issues; conduct preventive maintenance and maintain backups and documentation; lead technical reviews and commissioning support; evaluate vendor submittals, as-built drawings and compliance; analyse data and trends for energy optimisation; prepare technical reports and KPIs; and train maintenance and operations teams on BMS functionality and safety procedures.</p>
+                        <div class="timeline-tags">
+                            <span class="tag">Johnson Controls Metasys / FX</span>
+                            <span class="tag">BMS &amp; ELV</span>
+                            <span class="tag">BACnet · Modbus · KNX · OPC</span>
+                            <span class="tag">HVAC &amp; Energy Integration</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="timeline-item anim-scroll fade-right" style="--d:0.1s">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">Jun 2024 – 2026</span>
+                        <h3>BMS (Operation &amp; Technical) Lead</h3>
                         <h4>Dr. Sulaiman Al Habib Medical Group, Riyadh, Saudi Arabia</h4>
-                        <p>Lead BMS operation and technical support for a large-scale 24/7 healthcare facility. <strong>Mechanical/HVAC:</strong> oversee operation and maintenance of all HVAC systems — chillers, pumps, AHUs, FCUs, VAV systems, VFDs, and chilled-water distribution — ensuring 99.5%+ availability in Riyadh's extreme climate; monitor performance via BMS/SCADA, analyze trends to detect early-stage faults, and implement energy-saving measures including chiller sequencing, VFD speed optimization, and BMS setpoint fine-tuning. <strong>Electrical:</strong> manage LV systems (MDB, SMDB, DB), UPS, emergency generators, and lighting control, with CCTV, access control, and fire alarm oversight via the IBMS platform, all under HSE and Permit-to-Work (PTW) procedures. <strong>Plumbing &amp; Fire Protection:</strong> oversee cold/hot water supply, domestic pumps, drainage, sanitary installations, and coordinate inspection of fire alarm and suppression systems to maintain full operational compliance.</p>
+                        <p>Led BMS operation and technical support for a large-scale 24/7 healthcare facility. <strong>Mechanical/HVAC:</strong> oversaw operation and maintenance of chillers, pumps, AHUs, FCUs, VAV systems, VFDs and chilled-water distribution — maintaining 99.5%+ availability in Riyadh&rsquo;s extreme climate; monitored performance via BMS/SCADA, analysed trends to detect early-stage faults, and implemented energy-saving measures including chiller sequencing, VFD speed optimisation and BMS setpoint fine-tuning. <strong>Electrical &amp; ELV:</strong> managed LV systems (MDB, SMDB, DB), UPS, emergency generators and lighting control, with CCTV, access control and fire alarm oversight via the IBMS platform under HSE and Permit-to-Work procedures. <strong>Plumbing &amp; Fire Protection:</strong> oversaw cold/hot water supply, domestic pumps, drainage and sanitary installations, and coordinated inspection of fire alarm and suppression systems.</p>
                         <div class="timeline-tags">
                             <span class="tag">IBMS / BMS</span>
                             <span class="tag">HVAC Systems</span>
@@ -394,13 +358,13 @@
                         </div>
                     </div>
                 </div>
-                <div class="timeline-item anim-scroll fade-right" style="--d:0.15s">
+                <div class="timeline-item anim-scroll fade-left" style="--d:0.2s">
                     <div class="timeline-dot"></div>
                     <div class="timeline-content">
-                        <span class="timeline-date">Sep 2023 - Nov 2023</span>
+                        <span class="timeline-date">Sep 2023 – Nov 2023</span>
                         <h3>Assistant Electrical Engineer</h3>
                         <h4>New Solar, Colombo, Sri Lanka</h4>
-                        <p>Supported design, installation, and commissioning of solar PV systems for residential and commercial buildings. Conducted energy assessments, system sizing, BOQ preparation, and technical reporting for facility energy projects.</p>
+                        <p>Supported design, installation and commissioning of solar PV systems for residential and commercial buildings. Conducted energy assessments, system sizing, BOQ preparation and technical reporting for facility energy projects.</p>
                         <div class="timeline-tags">
                             <span class="tag">Solar PV</span>
                             <span class="tag">Energy Assessment</span>
@@ -408,13 +372,13 @@
                         </div>
                     </div>
                 </div>
-                <div class="timeline-item anim-scroll fade-left" style="--d:0.3s">
+                <div class="timeline-item anim-scroll fade-right" style="--d:0.3s">
                     <div class="timeline-dot"></div>
                     <div class="timeline-content">
-                        <span class="timeline-date">Feb 2023 - Aug 2023</span>
+                        <span class="timeline-date">Feb 2023 – Aug 2023</span>
                         <h3>MEP Engineering Intern</h3>
                         <h4>Department of Buildings, Batticaloa, Sri Lanka</h4>
-                        <p>Assisted in the supervision of Mechanical, Electrical, and Plumbing (MEP) systems for public buildings. Participated in Split AC system design and equipment selection, supported electrical works (lighting, panel board wiring, grounding), estimated plumbing quantities, and coordinated installation of CCTV, elevators, and fire safety systems. Prepared AutoCAD drawings, as-built plans, and system schematics for documentation and approval.</p>
+                        <p>Assisted in the supervision of Mechanical, Electrical and Plumbing (MEP) systems for public buildings. Participated in split AC system design and equipment selection, supported electrical works (lighting, panel board wiring, grounding), estimated plumbing quantities, and coordinated installation of CCTV, elevators and fire safety systems. Prepared AutoCAD drawings, as-built plans and system schematics for documentation and approval.</p>
                         <div class="timeline-tags">
                             <span class="tag">MEP</span>
                             <span class="tag">AutoCAD</span>
@@ -422,13 +386,13 @@
                         </div>
                     </div>
                 </div>
-                <div class="timeline-item anim-scroll fade-right" style="--d:0.45s">
+                <div class="timeline-item anim-scroll fade-left" style="--d:0.4s">
                     <div class="timeline-dot"></div>
                     <div class="timeline-content">
-                        <span class="timeline-date">Mar 2022 - Nov 2022</span>
+                        <span class="timeline-date">Mar 2022 – Nov 2022</span>
                         <h3>Assistant Electrical Engineer</h3>
                         <h4>Keells Consultants (Pvt), Colombo, Sri Lanka</h4>
-                        <p>Supported the Electrical/MEP engineering team in the design, installation, inspection, testing, commissioning, and maintenance of building services electrical systems. Contributed to electrical load calculations, drawing and specification reviews, equipment selection, site supervision, and technical documentation, coordinating with mechanical, HVAC, BMS, and fire protection disciplines. Monitored electrical installations for compliance with approved drawings and applicable standards, and assisted with troubleshooting, testing, commissioning, and handover activities.</p>
+                        <p>Supported the Electrical/MEP engineering team in design, installation, inspection, testing, commissioning and maintenance of building services electrical systems. Contributed to electrical load calculations, drawing and specification reviews, equipment selection, site supervision and technical documentation, coordinating with mechanical, HVAC, BMS and fire protection disciplines.</p>
                         <div class="timeline-tags">
                             <span class="tag">Electrical Design</span>
                             <span class="tag">Site Supervision</span>
@@ -436,10 +400,10 @@
                         </div>
                     </div>
                 </div>
-                <div class="timeline-item anim-scroll fade-left" style="--d:0.6s">
+                <div class="timeline-item anim-scroll fade-right" style="--d:0.5s">
                     <div class="timeline-dot"></div>
                     <div class="timeline-content">
-                        <span class="timeline-date">Mar 2021 - Oct 2021</span>
+                        <span class="timeline-date">Mar 2021 – Oct 2021</span>
                         <h3>Site Supervisor – Infrastructure &amp; Pipeline</h3>
                         <h4>BPPE, Jaffna, Sri Lanka</h4>
                         <p>Supervised daily site operations for civil and mechanical pipeline installation projects and managed the field crew. Prepared daily work reports and inspection records, and coordinated with project engineers and local authorities.</p>
@@ -456,41 +420,51 @@
 
     <!-- ========== TECHNICAL SKILLS SECTION ========== -->
     <section id="skills" class="section skills">
-        <div class="section-bg-icons">
-            <div class="bg-icon"><i class="fas fa-microchip"></i></div>
-            <div class="bg-icon"><i class="fas fa-solar-panel"></i></div>
-            <div class="bg-icon"><i class="fas fa-plug"></i></div>
-            <div class="bg-icon"><i class="fas fa-wifi"></i></div>
-            <div class="bg-icon"><i class="fas fa-server"></i></div>
-            <div class="bg-icon"><i class="fas fa-network-wired"></i></div>
-            <div class="bg-icon"><i class="fas fa-wind"></i></div>
-            <div class="bg-icon"><i class="fas fa-temperature-high"></i></div>
-            <div class="bg-icon"><i class="fas fa-fan"></i></div>
-            <div class="bg-icon"><i class="fas fa-lightbulb"></i></div>
-            <div class="bg-icon"><i class="fas fa-water"></i></div>
-            <div class="bg-icon"><i class="fas fa-bolt"></i></div>
-        </div>
         <div class="container">
-            <p class="section-tag center">My Expertise</p>
-            <h2 class="section-title center">Technical Skills</h2>
-            <div class="skills-categories bento-grid">
-                <div class="skill-category bento-wide tilt-3d card-glow anim-scroll fade-left">
-                    <h3><i class="fas fa-brain"></i> Building Management Systems (IBMS/BMS)</h3>
-                    <div class="skill-tags">
-                        <span class="skill-tag">IBMS Operations</span>
-                        <span class="skill-tag">BMS Operations</span>
-                        <span class="skill-tag">SCADA</span>
-                        <span class="skill-tag">Alarm Management</span>
-                        <span class="skill-tag">BACnet IP</span>
-                        <span class="skill-tag">BACnet MSTP</span>
-                        <span class="skill-tag">Modbus RTU</span>
-                        <span class="skill-tag">Modbus TCP</span>
-                        <span class="skill-tag">KNX</span>
-                        <span class="skill-tag">Building Automation</span>
-                    </div>
-                    <div class="tilt-3d-glow"></div>
+            <div class="section-head center">
+                <div>
+                    <p class="section-tag center">06 / My Expertise</p>
+                    <h2 class="section-title center">Technical Skills</h2>
                 </div>
-                <div class="skill-category bento-wide tilt-3d card-glow anim-scroll fade-right">
+            </div>
+            <div class="skills-categories bento-grid">
+                <div class="skill-category bento-wide card-glow anim-scroll fade-left">
+                    <h3><i class="fas fa-brain"></i> Building Management Systems (Metasys / FX)</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Johnson Controls Metasys</span>
+                        <span class="skill-tag">Johnson Controls FX</span>
+                        <span class="skill-tag">IBMS / BMS Operations</span>
+                        <span class="skill-tag">BMS Configuration</span>
+                        <span class="skill-tag">Alarm Management</span>
+                        <span class="skill-tag">Graphics &amp; Logic Sequences</span>
+                        <span class="skill-tag">Trend Logs</span>
+                        <span class="skill-tag">System Architecture</span>
+                        <span class="skill-tag">Controllers &amp; Field Devices</span>
+                        <span class="skill-tag">BACnet IP / MSTP</span>
+                        <span class="skill-tag">Modbus RTU / TCP</span>
+                        <span class="skill-tag">KNX</span>
+                        <span class="skill-tag">OPC</span>
+                        <span class="skill-tag">SCADA</span>
+                    </div>
+                </div>
+                <div class="skill-category bento-wide card-glow anim-scroll fade-right">
+                    <h3><i class="fas fa-network-wired"></i> ELV &amp; Integrated Systems</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">ELV Infrastructure</span>
+                        <span class="skill-tag">HVAC Integration</span>
+                        <span class="skill-tag">Lighting Control</span>
+                        <span class="skill-tag">Fire Alarm Integration</span>
+                        <span class="skill-tag">Access Control</span>
+                        <span class="skill-tag">CCTV</span>
+                        <span class="skill-tag">Energy Metering</span>
+                        <span class="skill-tag">System Integration</span>
+                        <span class="skill-tag">Network Reliability</span>
+                        <span class="skill-tag">Backups &amp; Documentation</span>
+                        <span class="skill-tag">Vendor Submittals</span>
+                        <span class="skill-tag">As-Built Drawings</span>
+                    </div>
+                </div>
+                <div class="skill-category card-glow anim-scroll fade-left">
                     <h3><i class="fas fa-temperature-low"></i> HVAC &amp; Mechanical Systems</h3>
                     <div class="skill-tags">
                         <span class="skill-tag">Chillers</span>
@@ -501,23 +475,37 @@
                         <span class="skill-tag">VAV Systems</span>
                         <span class="skill-tag">Pumps</span>
                         <span class="skill-tag">Control Valves</span>
+                        <span class="skill-tag">Chilled Water Systems</span>
                     </div>
-                    <div class="tilt-3d-glow"></div>
                 </div>
-                <div class="skill-category bento-tall tilt-3d card-glow anim-scroll fade-left">
+                <div class="skill-category card-glow anim-scroll fade-right">
+                    <h3><i class="fas fa-leaf"></i> Energy &amp; Optimisation</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Energy Management</span>
+                        <span class="skill-tag">Energy Monitoring</span>
+                        <span class="skill-tag">Energy Auditing</span>
+                        <span class="skill-tag">Trend Analysis</span>
+                        <span class="skill-tag">KPI Reporting</span>
+                        <span class="skill-tag">Chiller Sequencing</span>
+                        <span class="skill-tag">Setpoint Optimisation</span>
+                        <span class="skill-tag">Predictive Maintenance</span>
+                        <span class="skill-tag">IoT-BMS Integration</span>
+                    </div>
+                </div>
+                <div class="skill-category card-glow anim-scroll fade-left">
                     <h3><i class="fas fa-cogs"></i> Facility Management</h3>
                     <div class="skill-tags">
                         <span class="skill-tag">CMMS</span>
+                        <span class="skill-tag">CAFM</span>
                         <span class="skill-tag">Maintenance Planning</span>
                         <span class="skill-tag">Preventive Maintenance</span>
                         <span class="skill-tag">SLA Management</span>
                         <span class="skill-tag">Asset Management</span>
-                        <span class="skill-tag">Vendor Management</span>
-                        <span class="skill-tag">Contract Coordination</span>
+                        <span class="skill-tag">Vendor Coordination</span>
+                        <span class="skill-tag">Technical Reviews</span>
                     </div>
-                    <div class="tilt-3d-glow"></div>
                 </div>
-                <div class="skill-category bento-tall tilt-3d card-glow anim-scroll fade-right">
+                <div class="skill-category card-glow anim-scroll fade-right">
                     <h3><i class="fas fa-bolt"></i> Electrical &amp; Safety Systems</h3>
                     <div class="skill-tags">
                         <span class="skill-tag">LV Distribution</span>
@@ -527,56 +515,33 @@
                         <span class="skill-tag">Fire Alarm Systems</span>
                         <span class="skill-tag">CCTV</span>
                         <span class="skill-tag">Access Control</span>
-                    </div>
-                    <div class="tilt-3d-glow"></div>
-                </div>
-                <div class="skill-category bento-tall tilt-3d card-glow anim-scroll fade-left">
-                    <h3><i class="fas fa-fire-extinguisher"></i> Fire &amp; Life Safety</h3>
-                    <div class="skill-tags">
-                        <span class="skill-tag">Fire Alarm Systems</span>
-                        <span class="skill-tag">Life Safety</span>
-                        <span class="skill-tag">Code Compliance</span>
-                        <span class="skill-tag">Inspection Reports</span>
                         <span class="skill-tag">HSE Compliance</span>
                     </div>
-                    <div class="tilt-3d-glow"></div>
                 </div>
-                <div class="skill-category bento-tall tilt-3d card-glow anim-scroll fade-right">
-                    <h3><i class="fas fa-bottle-water"></i> Plumbing Systems</h3>
+                <div class="skill-category card-glow anim-scroll fade-left">
+                    <h3><i class="fas fa-bottle-water"></i> Plumbing &amp; Fire Protection</h3>
                     <div class="skill-tags">
                         <span class="skill-tag">Piping Systems</span>
                         <span class="skill-tag">Pump Systems</span>
                         <span class="skill-tag">Water Distribution</span>
-                        <span class="skill-tag">Drainage Design</span>
-                        <span class="skill-tag">Water Treatment</span>
+                        <span class="skill-tag">Drainage</span>
+                        <span class="skill-tag">Fire Alarm &amp; Suppression</span>
+                        <span class="skill-tag">Life Safety</span>
+                        <span class="skill-tag">Code Compliance</span>
                     </div>
-                    <div class="tilt-3d-glow"></div>
                 </div>
-                <div class="skill-category tilt-3d card-glow anim-scroll fade-left">
+                <div class="skill-category card-glow anim-scroll fade-right">
                     <h3><i class="fas fa-charging-station"></i> Building Automation Protocols</h3>
                     <div class="skill-tags">
-                        <span class="skill-tag">BACnet IP/MSTP</span>
-                        <span class="skill-tag">Modbus RTU/TCP</span>
+                        <span class="skill-tag">BACnet IP / MSTP</span>
+                        <span class="skill-tag">Modbus RTU / TCP</span>
                         <span class="skill-tag">KNX</span>
                         <span class="skill-tag">OPC</span>
                         <span class="skill-tag">MQTT</span>
                         <span class="skill-tag">SCADA</span>
                     </div>
-                    <div class="tilt-3d-glow"></div>
                 </div>
-                <div class="skill-category tilt-3d card-glow anim-scroll fade-right">
-                    <h3><i class="fas fa-leaf"></i> Energy &amp; Sustainability</h3>
-                    <div class="skill-tags">
-                        <span class="skill-tag">Energy Management</span>
-                        <span class="skill-tag">Energy Monitoring</span>
-                        <span class="skill-tag">Energy Auditing</span>
-                        <span class="skill-tag">IoT-BMS Integration</span>
-                        <span class="skill-tag">Predictive Maintenance</span>
-                        <span class="skill-tag">Smart Building Analytics</span>
-                    </div>
-                    <div class="tilt-3d-glow"></div>
-                </div>
-                <div class="skill-category tilt-3d card-glow anim-scroll fade-left">
+                <div class="skill-category card-glow anim-scroll fade-left">
                     <h3><i class="fas fa-mobile-alt"></i> Smart Building Technologies</h3>
                     <div class="skill-tags">
                         <span class="skill-tag">Smart Building Analytics</span>
@@ -585,9 +550,8 @@
                         <span class="skill-tag">Digital Twin Concepts</span>
                         <span class="skill-tag">Energy Monitoring</span>
                     </div>
-                    <div class="tilt-3d-glow"></div>
                 </div>
-                <div class="skill-category tilt-3d card-glow anim-scroll fade-right">
+                <div class="skill-category card-glow anim-scroll fade-right">
                     <h3><i class="fas fa-project-diagram"></i> Engineering &amp; Design</h3>
                     <div class="skill-tags">
                         <span class="skill-tag">AutoCAD</span>
@@ -595,10 +559,10 @@
                         <span class="skill-tag">BOQ Preparation</span>
                         <span class="skill-tag">Technical Documentation</span>
                         <span class="skill-tag">As-Built Plans</span>
+                        <span class="skill-tag">Schematics</span>
                     </div>
-                    <div class="tilt-3d-glow"></div>
                 </div>
-                <div class="skill-category tilt-3d card-glow anim-scroll fade-left">
+                <div class="skill-category card-glow anim-scroll fade-left">
                     <h3><i class="fas fa-tools"></i> Maintenance &amp; Compliance</h3>
                     <div class="skill-tags">
                         <span class="skill-tag">Fault Diagnosis</span>
@@ -607,9 +571,8 @@
                         <span class="skill-tag">Checklists &amp; PPM</span>
                         <span class="skill-tag">HSE Compliance</span>
                     </div>
-                    <div class="tilt-3d-glow"></div>
                 </div>
-                <div class="skill-category tilt-3d card-glow anim-scroll fade-right">
+                <div class="skill-category card-glow anim-scroll fade-right">
                     <h3><i class="fas fa-user-tie"></i> Team Leadership &amp; Training</h3>
                     <div class="skill-tags">
                         <span class="skill-tag">Team Supervision</span>
@@ -618,9 +581,8 @@
                         <span class="skill-tag">Performance Reviews</span>
                         <span class="skill-tag">SLA Compliance</span>
                     </div>
-                    <div class="tilt-3d-glow"></div>
                 </div>
-                <div class="skill-category bento-wide tilt-3d card-glow anim-scroll fade-left">
+                <div class="skill-category bento-wide card-glow anim-scroll fade-left">
                     <h3><i class="fas fa-database"></i> Critical Facilities &amp; Data Center MEP</h3>
                     <div class="skill-tags">
                         <span class="skill-tag">Precision Cooling</span>
@@ -632,21 +594,22 @@
                         <span class="skill-tag">DCIM Integration</span>
                         <span class="skill-tag">BMS-BAS Integration</span>
                         <span class="skill-tag">Hot Aisle / Cold Aisle</span>
-                        <span class="skill-tag">Cooling Load Simulation</span>
                     </div>
-                    <div class="tilt-3d-glow"></div>
                 </div>
-                <div class="skill-category tilt-3d card-glow anim-scroll fade-right">
+                <div class="skill-category card-glow anim-scroll fade-right">
                     <h3><i class="fas fa-code"></i> Software &amp; Tools</h3>
                     <div class="skill-tags">
+                        <span class="skill-tag">Johnson Controls Metasys UI</span>
+                        <span class="skill-tag">SCADA Platforms</span>
+                        <span class="skill-tag">CAFM</span>
+                        <span class="skill-tag">Power BI</span>
+                        <span class="skill-tag">Excel</span>
+                        <span class="skill-tag">AutoCAD</span>
+                        <span class="skill-tag">TIA Portal V20</span>
                         <span class="skill-tag">SolidWorks</span>
                         <span class="skill-tag">MATLAB</span>
                         <span class="skill-tag">MS Office</span>
-                        <span class="skill-tag">TIA Portal V20</span>
-                        <span class="skill-tag">AutoCAD</span>
-                        <span class="skill-tag">SCADA Platforms</span>
                     </div>
-                    <div class="tilt-3d-glow"></div>
                 </div>
             </div>
         </div>
@@ -654,100 +617,96 @@
 
     <!-- ========== PORTFOLIO SECTION ========== -->
     <section id="portfolio" class="section portfolio">
-        <div class="section-bg-icons">
-            <div class="bg-icon"><i class="fas fa-building"></i></div>
-            <div class="bg-icon"><i class="fas fa-hospital"></i></div>
-            <div class="bg-icon"><i class="fas fa-industry"></i></div>
-            <div class="bg-icon"><i class="fas fa-hotel"></i></div>
-            <div class="bg-icon"><i class="fas fa-warehouse"></i></div>
-            <div class="bg-icon"><i class="fas fa-city"></i></div>
-            <div class="bg-icon"><i class="fas fa-drafting-compass"></i></div>
-            <div class="bg-icon"><i class="fas fa-cogs"></i></div>
-            <div class="bg-icon"><i class="fas fa-fan"></i></div>
-        </div>
         <div class="container">
-            <p class="section-tag center">My Work</p>
-            <h2 class="section-title center">Featured Projects</h2>
+            <div class="section-head center">
+                <div>
+                    <p class="section-tag center">07 / My Work</p>
+                    <h2 class="section-title center">Featured Projects</h2>
+                </div>
+            </div>
             <div class="portfolio-filters">
                 <button class="filter-btn active" data-filter="all">All</button>
                 <button class="filter-btn" data-filter="bms">BMS</button>
+                <button class="filter-btn" data-filter="elv">ELV</button>
                 <button class="filter-btn" data-filter="mep">MEP</button>
-                <button class="filter-btn" data-filter="bas">BAS</button>
                 <button class="filter-btn" data-filter="hvac">HVAC</button>
             </div>
             <div class="portfolio-grid">
-                <div class="portfolio-card tilt-3d card-glow anim-scroll scale-in" data-category="bms" style="--d:0s">
-                    <div class="tilt-3d-inner">
-                        <div class="portfolio-img">
-                            <img src="images/projects/bms-habib.jpg" alt="Healthcare IBMS Operations">
-                            <div class="portfolio-overlay">
-                                <button class="portfolio-link" onclick="openModal('project1')"><i class="fas fa-external-link-alt"></i></button>
-                            </div>
-                        </div>
-                        <div class="portfolio-info">
-                            <span class="portfolio-tag">BMS</span>
-                            <h3>Healthcare IBMS Operations</h3>
-                            <p>Hospital-wide IBMS/BMS operations for Dr. Sulaiman Al Habib Medical Group.</p>
+                <div class="portfolio-card card-glow anim-scroll scale-in" data-category="elv" style="--d:0s">
+                    <div class="portfolio-img">
+                        <img src="images/about-work.jpg" alt="BMS &amp; ELV Engineering at Awtad">
+                        <div class="portfolio-overlay">
+                            <button class="portfolio-link" onclick="openModal('project0')" aria-label="Open project"><i class="fas fa-external-link-alt"></i></button>
                         </div>
                     </div>
-                    <div class="tilt-3d-glow"></div>
+                    <div class="portfolio-info">
+                        <span class="portfolio-tag">BMS &amp; ELV</span>
+                        <h3>BMS &amp; ELV Engineering — Awtad</h3>
+                        <p>Johnson Controls Metasys/FX configuration, ELV integration, commissioning support and energy optimisation across company projects.</p>
+                    </div>
                 </div>
-                <div class="portfolio-card tilt-3d card-glow anim-scroll scale-in" data-category="mep" style="--d:0.15s">
-                    <div class="tilt-3d-inner">
-                        <div class="portfolio-img">
-                            <img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=600&h=400&fit=crop&q=80" alt="Government Building MEP Projects">
-                            <div class="portfolio-overlay">
-                                <button class="portfolio-link" onclick="openModal('project2')"><i class="fas fa-external-link-alt"></i></button>
-                            </div>
-                        </div>
-                        <div class="portfolio-info">
-                            <span class="portfolio-tag">MEP</span>
-                            <h3>Government Building MEP Projects</h3>
-                            <p>MEP design support and supervision for public buildings in Sri Lanka.</p>
+                <div class="portfolio-card card-glow anim-scroll scale-in" data-category="bms" style="--d:0.1s">
+                    <div class="portfolio-img">
+                        <img src="images/projects/bms-habib.jpg" alt="Healthcare IBMS Operations">
+                        <div class="portfolio-overlay">
+                            <button class="portfolio-link" onclick="openModal('project1')" aria-label="Open project"><i class="fas fa-external-link-alt"></i></button>
                         </div>
                     </div>
-                    <div class="tilt-3d-glow"></div>
+                    <div class="portfolio-info">
+                        <span class="portfolio-tag">BMS</span>
+                        <h3>Healthcare IBMS Operations</h3>
+                        <p>Hospital-wide IBMS/BMS operations for Dr. Sulaiman Al Habib Medical Group — 10,000+ points at 99.5%+ uptime.</p>
+                    </div>
                 </div>
-                <div class="portfolio-card tilt-3d card-glow anim-scroll scale-in" data-category="bas" style="--d:0.3s">
-                    <div class="tilt-3d-inner">
-                        <div class="portfolio-img">
-                            <img src="https://images.unsplash.com/photo-1581092160607-ee22621dd758?w=600&h=400&fit=crop&q=80" alt="HVAC Energy Optimization Research">
-                            <div class="portfolio-overlay">
-                                <button class="portfolio-link" onclick="openModal('project3')"><i class="fas fa-external-link-alt"></i></button>
-                            </div>
-                        </div>
-                        <div class="portfolio-info">
-                            <span class="portfolio-tag">BAS</span>
-                            <h3>HVAC Energy Optimization Research</h3>
-                            <p>Smart control strategies to optimize HVAC energy consumption.</p>
+                <div class="portfolio-card card-glow anim-scroll scale-in" data-category="mep" style="--d:0.2s">
+                    <div class="portfolio-img">
+                        <img src="images/work-locations/buildingdepartment1.jpg" alt="Government Building MEP Projects">
+                        <div class="portfolio-overlay">
+                            <button class="portfolio-link" onclick="openModal('project2')" aria-label="Open project"><i class="fas fa-external-link-alt"></i></button>
                         </div>
                     </div>
-                    <div class="tilt-3d-glow"></div>
+                    <div class="portfolio-info">
+                        <span class="portfolio-tag">MEP</span>
+                        <h3>Government Building MEP Projects</h3>
+                        <p>MEP design support and supervision for public buildings in Sri Lanka.</p>
+                    </div>
                 </div>
-                <div class="portfolio-card tilt-3d card-glow anim-scroll scale-in" data-category="hvac" style="--d:0.45s">
-                    <div class="tilt-3d-inner">
-                        <div class="portfolio-img">
-                            <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=600&h=400&fit=crop&q=80" alt="Hospital HVAC Systems">
-                            <div class="portfolio-overlay">
-                                <button class="portfolio-link" onclick="openModal('project4')"><i class="fas fa-external-link-alt"></i></button>
-                            </div>
-                        </div>
-                        <div class="portfolio-info">
-                            <span class="portfolio-tag">HVAC</span>
-                            <h3>Hospital HVAC Systems</h3>
-                            <p>24/7 operation of chillers, AHUs, FCUs, cooling towers and VFDs.</p>
+                <div class="portfolio-card card-glow anim-scroll scale-in" data-category="hvac" style="--d:0.3s">
+                    <div class="portfolio-img">
+                        <img src="images/work-locations/dr-sulaiman2.jpg" alt="Hospital HVAC Systems">
+                        <div class="portfolio-overlay">
+                            <button class="portfolio-link" onclick="openModal('project4')" aria-label="Open project"><i class="fas fa-external-link-alt"></i></button>
                         </div>
                     </div>
-                    <div class="tilt-3d-glow"></div>
+                    <div class="portfolio-info">
+                        <span class="portfolio-tag">HVAC</span>
+                        <h3>Hospital HVAC Systems</h3>
+                        <p>24/7 operation of chillers, AHUs, FCUs, cooling towers and VFDs.</p>
+                    </div>
+                </div>
+                <div class="portfolio-card card-glow anim-scroll scale-in" data-category="hvac" style="--d:0.4s">
+                    <div class="portfolio-img">
+                        <img src="https://images.unsplash.com/photo-1581092160607-ee22621dd758?w=600&h=400&fit=crop&q=80" alt="HVAC Energy Optimization Research">
+                        <div class="portfolio-overlay">
+                            <button class="portfolio-link" onclick="openModal('project3')" aria-label="Open project"><i class="fas fa-external-link-alt"></i></button>
+                        </div>
+                    </div>
+                    <div class="portfolio-info">
+                        <span class="portfolio-tag">HVAC</span>
+                        <h3>HVAC Energy Optimization Research</h3>
+                        <p>Smart control strategies to optimise HVAC energy consumption.</p>
+                    </div>
                 </div>
             </div>
 
             <!-- Google Drive Work Collection -->
             <div class="drive-section anim-scroll fade-up" style="--d:0.2s">
                 <div class="drive-header">
-                    <h3><i class="fab fa-google-drive"></i> My Work Collection</h3>
-                    <p>Browse through my complete project portfolio on Google Drive</p>
-                    <a href="https://drive.google.com/drive/folders/1Ok4X0dbpn2TLIjkFEToT33ZM3UPvntur?usp=sharing" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-3d drive-external-link">
+                    <div>
+                        <h3><i class="fab fa-google-drive"></i> My Work Collection</h3>
+                        <p>Browse through my complete project portfolio on Google Drive</p>
+                    </div>
+                    <a href="https://drive.google.com/drive/folders/1Ok4X0dbpn2TLIjkFEToT33ZM3UPvntur?usp=sharing" target="_blank" rel="noopener noreferrer" class="btn btn-primary drive-external-link">
                         <i class="fas fa-external-link-alt"></i> Open in Google Drive
                     </a>
                 </div>
@@ -756,17 +715,18 @@
                         <i class="fas fa-lock"></i>
                         <h4>Collection Locked</h4>
                         <p>Fill the quick form to unlock my complete project portfolio &amp; resume.</p>
-                        <button class="btn btn-primary btn-3d" onclick="requestAccess('drive'); return false;"><i class="fas fa-unlock-alt"></i> Unlock Collection</button>
+                        <button class="btn btn-primary" onclick="requestAccess('drive'); return false;"><i class="fas fa-unlock-alt"></i> Unlock Collection</button>
                     </div>
                     <div class="drive-embed-container" id="driveEmbed" style="display:none;">
-                        <iframe 
-                            src="https://drive.google.com/embeddedfolderview?id=1Ok4X0dbpn2TLIjkFEToT33ZM3UPvntur#grid" 
-                            frameborder="0" 
-                            scrolling="no" 
-                            width="100%" 
+                        <iframe
+                            src="https://drive.google.com/embeddedfolderview?id=1Ok4X0dbpn2TLIjkFEToT33ZM3UPvntur#grid"
+                            frameborder="0"
+                            scrolling="no"
+                            width="100%"
                             height="500"
                             class="drive-iframe"
-                            loading="lazy">
+                            loading="lazy"
+                            title="Google Drive work collection">
                         </iframe>
                     </div>
                 </div>
@@ -776,19 +736,15 @@
 
     <!-- ========== WORK LOCATIONS GALLERY SECTION ========== -->
     <section id="work-locations" class="section work-locations">
-        <div class="section-bg-icons">
-            <div class="bg-icon"><i class="fas fa-map-marked-alt"></i></div>
-            <div class="bg-icon"><i class="fas fa-hard-hat"></i></div>
-            <div class="bg-icon"><i class="fas fa-building"></i></div>
-            <div class="bg-icon"><i class="fas fa-industry"></i></div>
-            <div class="bg-icon"><i class="fas fa-sun"></i></div>
-            <div class="bg-icon"><i class="fas fa-city"></i></div>
-            <div class="bg-icon"><i class="fas fa-camera"></i></div>
-        </div>
         <div class="container">
-            <p class="section-tag center">On-Site</p>
-            <h2 class="section-title center">Work Locations</h2>
-            <p class="section-sub center">A glimpse of the projects and sites I've worked on across Saudi Arabia and Sri Lanka.</p>
+            <div class="section-head">
+                <div>
+                    <p class="section-tag">08 / On-Site</p>
+                    <h2 class="section-title">Work Locations</h2>
+                    <p class="section-sub">A glimpse of the projects and sites I&rsquo;ve worked on across Saudi Arabia and Sri Lanka.</p>
+                </div>
+                <span class="section-folio">Field archive</span>
+            </div>
             <div class="gallery-slider-wrap anim-scroll fade-up">
                 <button class="gallery-arrow gallery-arrow-left" id="galleryScrollLeft" aria-label="Scroll left"><i class="fas fa-chevron-left"></i></button>
                 <div class="gallery-grid" id="workGallery"></div>
@@ -810,20 +766,14 @@
 
     <!-- ========== CASE STUDIES SECTION ========== -->
     <section id="case-studies" class="section case-studies">
-        <div class="section-bg-icons">
-            <div class="bg-icon"><i class="fas fa-search"></i></div>
-            <div class="bg-icon"><i class="fas fa-wrench"></i></div>
-            <div class="bg-icon"><i class="fas fa-chart-line"></i></div>
-            <div class="bg-icon"><i class="fas fa-flask"></i></div>
-            <div class="bg-icon"><i class="fas fa-screwdriver-wrench"></i></div>
-            <div class="bg-icon"><i class="fas fa-clipboard-check"></i></div>
-            <div class="bg-icon"><i class="fas fa-exclamation-triangle"></i></div>
-            <div class="bg-icon"><i class="fas fa-lightbulb"></i></div>
-            <div class="bg-icon"><i class="fas fa-microchip"></i></div>
-        </div>
         <div class="container">
-            <p class="section-tag center">Field Experience</p>
-            <h2 class="section-title center">Case Studies — Challenges &amp; Solutions</h2>
+            <div class="section-head">
+                <div>
+                    <p class="section-tag">09 / Field Experience</p>
+                    <h2 class="section-title">Case Studies — <span class="serif-accent">Challenges &amp; Solutions</span></h2>
+                </div>
+                <span class="section-folio">Field notes</span>
+            </div>
 
             <div class="case-slider-wrap anim-scroll fade-up">
                 <button class="case-arrow case-arrow-left" id="caseScrollLeft" aria-label="Scroll left"><i class="fas fa-chevron-left"></i></button>
@@ -831,255 +781,243 @@
                 <div class="case-scroll" id="caseScroll">
 
                     <!-- Case Study 1 -->
-                    <div class="case-card tilt-3d card-glow" data-card-id="cs-1">
-                        <div class="tilt-3d-inner">
-                            <div class="case-post-header">
-                                <div class="case-avatar">SK</div>
-                                <div class="case-author">
-                                    <span class="case-author-name">Eng. Suresh Kumar</span>
-                                    <span class="case-post-date">Aug 2026 &middot; 5 min read</span>
-                                </div>
-                                <span class="case-tag">HVAC</span>
+                    <div class="case-card card-glow" data-card-id="cs-1">
+                        <div class="case-post-header">
+                            <div class="case-avatar">SK</div>
+                            <div class="case-author">
+                                <span class="case-author-name">Eng. Suresh Kumar</span>
+                                <span class="case-post-date">HVAC · 5 min read</span>
                             </div>
-                            <div class="case-cover">
-                                <img src="https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?w=700&h=380&fit=crop&q=80" alt="Case study cover" draggable="false">
-                                <span class="case-num">01</span>
+                            <span class="case-tag">HVAC</span>
+                        </div>
+                        <div class="case-cover">
+                            <img src="images/work-locations/dr-sulaiman1.jpg" alt="Chilled water plant" draggable="false">
+                            <span class="case-num">01</span>
+                        </div>
+                        <div class="case-body">
+                            <h3>Chilled Water Pressure Instability at Part Load</h3>
+                            <div class="case-block challenge">
+                                <h4><i class="fas fa-exclamation-triangle"></i> The Challenge</h4>
+                                <p>During low-load periods the chilled-water differential pressure swung above and below setpoint, causing pump hunting, unstable AHU control-valve modulation and comfort complaints in parts of the hospital.</p>
                             </div>
-                            <div class="case-body">
-                                <h3>[Case Study Title — e.g. Chilled Water Pressure Instability]</h3>
-                                <div class="case-block challenge">
-                                    <h4><i class="fas fa-exclamation-triangle"></i> The Challenge</h4>
-                                    <p>[Describe the issue you faced — what went wrong, the symptoms you observed, and its impact on the building/facility.]</p>
-                                </div>
-                                <div class="case-block solution">
-                                    <h4><i class="fas fa-lightbulb"></i> The Solution</h4>
-                                    <p>[Describe how you diagnosed the root cause and the steps you took to resolve it.]</p>
-                                </div>
-                                <div class="case-block">
-                                    <h4><i class="fas fa-cogs"></i> Techniques Used</h4>
-                                    <div class="case-tags">
-                                        <span class="skill-tag">Technique 1</span>
-                                        <span class="skill-tag">Technique 2</span>
-                                        <span class="skill-tag">Technique 3</span>
-                                    </div>
-                                </div>
-                                <div class="case-outcome">
-                                    <i class="fas fa-chart-line"></i> [Outcome — measurable result, e.g. fault resolved, uptime restored]
+                            <div class="case-block solution">
+                                <h4><i class="fas fa-lightbulb"></i> The Solution</h4>
+                                <p>Reviewed BMS trend logs across the pump set, AHU valves and chillers, verified sensor calibration and valve authority, then introduced a scheduled differential-pressure reset with stable lead/lag pump sequencing and alarm limits.</p>
+                            </div>
+                            <div class="case-block">
+                                <h4><i class="fas fa-cogs"></i> Techniques Used</h4>
+                                <div class="case-tags">
+                                    <span class="skill-tag">BMS Trend Analysis</span>
+                                    <span class="skill-tag">DP Reset</span>
+                                    <span class="skill-tag">Pump Sequencing</span>
                                 </div>
                             </div>
-                            <div class="case-post-footer">
-                                <button type="button" class="case-action case-like" data-card-id="cs-1" aria-label="Like this post">
-                                    <i class="fas fa-heart"></i> <span class="case-like-count">0</span>
-                                </button>
-                                <button type="button" class="case-action case-comment-toggle" data-card-id="cs-1" aria-label="View comments">
-                                    <i class="fas fa-comment"></i> <span class="case-comment-count">0</span>
-                                </button>
-                                <button type="button" class="case-action case-share" aria-label="Share this post">
-                                    <i class="fas fa-share-alt"></i> <span>Share</span>
-                                </button>
-                                <a href="#contact" class="case-read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                            <div class="case-outcome">
+                                <i class="fas fa-chart-line"></i> Stabilised loop pressure, reduced pump cycling and restored smooth AHU valve control.
                             </div>
-                            <div class="case-comments" data-comments-for="cs-1" hidden>
-                                <div class="case-comments-list"></div>
-                                <div class="case-comment-form">
-                                    <input type="text" class="case-comment-name" placeholder="Your name" maxlength="30" autocomplete="name" aria-label="Your name">
-                                    <div class="case-comment-input-row">
-                                        <input type="text" class="case-comment-text" placeholder="Write a comment..." maxlength="300" aria-label="Comment text">
-                                        <button type="button" class="case-comment-post" data-card-id="cs-1" aria-label="Post comment"><i class="fas fa-paper-plane"></i></button>
-                                    </div>
+                        </div>
+                        <div class="case-post-footer">
+                            <button type="button" class="case-action case-like" data-card-id="cs-1" aria-label="Like this post">
+                                <i class="fas fa-heart"></i> <span class="case-like-count">0</span>
+                            </button>
+                            <button type="button" class="case-action case-comment-toggle" data-card-id="cs-1" aria-label="View comments">
+                                <i class="fas fa-comment"></i> <span class="case-comment-count">0</span>
+                            </button>
+                            <button type="button" class="case-action case-share" aria-label="Share this post">
+                                <i class="fas fa-share-alt"></i> <span>Share</span>
+                            </button>
+                            <a href="#contact" class="case-read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                        <div class="case-comments" data-comments-for="cs-1" hidden>
+                            <div class="case-comments-list"></div>
+                            <div class="case-comment-form">
+                                <input type="text" class="case-comment-name" placeholder="Your name" maxlength="30" autocomplete="name" aria-label="Your name">
+                                <div class="case-comment-input-row">
+                                    <input type="text" class="case-comment-text" placeholder="Write a comment..." maxlength="300" aria-label="Comment text">
+                                    <button type="button" class="case-comment-post" data-card-id="cs-1" aria-label="Post comment"><i class="fas fa-paper-plane"></i></button>
                                 </div>
                             </div>
                         </div>
-                        <div class="tilt-3d-glow"></div>
                     </div>
 
                     <!-- Case Study 2 -->
-                    <div class="case-card tilt-3d card-glow" data-card-id="cs-2">
-                        <div class="tilt-3d-inner">
-                            <div class="case-post-header">
-                                <div class="case-avatar">SK</div>
-                                <div class="case-author">
-                                    <span class="case-author-name">Eng. Suresh Kumar</span>
-                                    <span class="case-post-date">Jul 2026 &middot; 6 min read</span>
-                                </div>
-                                <span class="case-tag">BMS / IBMS</span>
+                    <div class="case-card card-glow" data-card-id="cs-2">
+                        <div class="case-post-header">
+                            <div class="case-avatar">SK</div>
+                            <div class="case-author">
+                                <span class="case-author-name">Eng. Suresh Kumar</span>
+                                <span class="case-post-date">BMS / IBMS · 6 min read</span>
                             </div>
-                            <div class="case-cover">
-                                <img src="https://images.unsplash.com/photo-1581092160607-ee22621dd758?w=700&h=380&fit=crop&q=80" alt="Case study cover" draggable="false">
-                                <span class="case-num">02</span>
+                            <span class="case-tag">BMS / IBMS</span>
+                        </div>
+                        <div class="case-cover">
+                            <img src="images/projects/bms-habib.jpg" alt="BMS control room" draggable="false">
+                            <span class="case-num">02</span>
+                        </div>
+                        <div class="case-body">
+                            <h3>BMS Alarm Flooding &amp; Fault Response</h3>
+                            <div class="case-block challenge">
+                                <h4><i class="fas fa-exclamation-triangle"></i> The Challenge</h4>
+                                <p>Repeated nuisance alarms from field devices were masking genuine faults in the 10,000+ point BMS, slowing operator response and making it difficult to prioritise critical hospital systems.</p>
                             </div>
-                            <div class="case-body">
-                                <h3>[Case Study Title — e.g. BMS Alarm Flooding &amp; Fault Response]</h3>
-                                <div class="case-block challenge">
-                                    <h4><i class="fas fa-exclamation-triangle"></i> The Challenge</h4>
-                                    <p>[Describe the issue you faced — what went wrong, the symptoms you observed, and its impact on the building/facility.]</p>
-                                </div>
-                                <div class="case-block solution">
-                                    <h4><i class="fas fa-lightbulb"></i> The Solution</h4>
-                                    <p>[Describe how you diagnosed the root cause and the steps you took to resolve it.]</p>
-                                </div>
-                                <div class="case-block">
-                                    <h4><i class="fas fa-cogs"></i> Techniques Used</h4>
-                                    <div class="case-tags">
-                                        <span class="skill-tag">Technique 1</span>
-                                        <span class="skill-tag">Technique 2</span>
-                                        <span class="skill-tag">Technique 3</span>
-                                    </div>
-                                </div>
-                                <div class="case-outcome">
-                                    <i class="fas fa-chart-line"></i> [Outcome — measurable result, e.g. alarm response time reduced]
+                            <div class="case-block solution">
+                                <h4><i class="fas fa-lightbulb"></i> The Solution</h4>
+                                <p>Built an alarm-triage routine: grouped alarms by system and priority, checked sensor reliability and event state before acting, corrected deadbands and delays, and escalated only verified faults to the maintenance team with clear work orders.</p>
+                            </div>
+                            <div class="case-block">
+                                <h4><i class="fas fa-cogs"></i> Techniques Used</h4>
+                                <div class="case-tags">
+                                    <span class="skill-tag">Alarm Rationalisation</span>
+                                    <span class="skill-tag">BACnet Points</span>
+                                    <span class="skill-tag">Root Cause Analysis</span>
                                 </div>
                             </div>
-                            <div class="case-post-footer">
-                                <button type="button" class="case-action case-like" data-card-id="cs-2" aria-label="Like this post">
-                                    <i class="fas fa-heart"></i> <span class="case-like-count">0</span>
-                                </button>
-                                <button type="button" class="case-action case-comment-toggle" data-card-id="cs-2" aria-label="View comments">
-                                    <i class="fas fa-comment"></i> <span class="case-comment-count">0</span>
-                                </button>
-                                <button type="button" class="case-action case-share" aria-label="Share this post">
-                                    <i class="fas fa-share-alt"></i> <span>Share</span>
-                                </button>
-                                <a href="#contact" class="case-read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                            <div class="case-outcome">
+                                <i class="fas fa-chart-line"></i> Cleaner alarm list, faster fault verification and better prioritisation of critical issues.
                             </div>
-                            <div class="case-comments" data-comments-for="cs-2" hidden>
-                                <div class="case-comments-list"></div>
-                                <div class="case-comment-form">
-                                    <input type="text" class="case-comment-name" placeholder="Your name" maxlength="30" autocomplete="name" aria-label="Your name">
-                                    <div class="case-comment-input-row">
-                                        <input type="text" class="case-comment-text" placeholder="Write a comment..." maxlength="300" aria-label="Comment text">
-                                        <button type="button" class="case-comment-post" data-card-id="cs-2" aria-label="Post comment"><i class="fas fa-paper-plane"></i></button>
-                                    </div>
+                        </div>
+                        <div class="case-post-footer">
+                            <button type="button" class="case-action case-like" data-card-id="cs-2" aria-label="Like this post">
+                                <i class="fas fa-heart"></i> <span class="case-like-count">0</span>
+                            </button>
+                            <button type="button" class="case-action case-comment-toggle" data-card-id="cs-2" aria-label="View comments">
+                                <i class="fas fa-comment"></i> <span class="case-comment-count">0</span>
+                            </button>
+                            <button type="button" class="case-action case-share" aria-label="Share this post">
+                                <i class="fas fa-share-alt"></i> <span>Share</span>
+                            </button>
+                            <a href="#contact" class="case-read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                        <div class="case-comments" data-comments-for="cs-2" hidden>
+                            <div class="case-comments-list"></div>
+                            <div class="case-comment-form">
+                                <input type="text" class="case-comment-name" placeholder="Your name" maxlength="30" autocomplete="name" aria-label="Your name">
+                                <div class="case-comment-input-row">
+                                    <input type="text" class="case-comment-text" placeholder="Write a comment..." maxlength="300" aria-label="Comment text">
+                                    <button type="button" class="case-comment-post" data-card-id="cs-2" aria-label="Post comment"><i class="fas fa-paper-plane"></i></button>
                                 </div>
                             </div>
                         </div>
-                        <div class="tilt-3d-glow"></div>
                     </div>
 
                     <!-- Case Study 3 -->
-                    <div class="case-card tilt-3d card-glow" data-card-id="cs-3">
-                        <div class="tilt-3d-inner">
-                            <div class="case-post-header">
-                                <div class="case-avatar">SK</div>
-                                <div class="case-author">
-                                    <span class="case-author-name">Eng. Suresh Kumar</span>
-                                    <span class="case-post-date">Jun 2026 &middot; 4 min read</span>
-                                </div>
-                                <span class="case-tag">Energy</span>
+                    <div class="case-card card-glow" data-card-id="cs-3">
+                        <div class="case-post-header">
+                            <div class="case-avatar">SK</div>
+                            <div class="case-author">
+                                <span class="case-author-name">Eng. Suresh Kumar</span>
+                                <span class="case-post-date">Energy · 4 min read</span>
                             </div>
-                            <div class="case-cover">
-                                <img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=700&h=380&fit=crop&q=80" alt="Case study cover" draggable="false">
-                                <span class="case-num">03</span>
+                            <span class="case-tag">Energy</span>
+                        </div>
+                        <div class="case-cover">
+                            <img src="images/work-locations/dr-sulaiman2.jpg" alt="Hospital plant room" draggable="false">
+                            <span class="case-num">03</span>
+                        </div>
+                        <div class="case-body">
+                            <h3>Energy Consumption Spike Diagnosis</h3>
+                            <div class="case-block challenge">
+                                <h4><i class="fas fa-exclamation-triangle"></i> The Challenge</h4>
+                                <p>A gradual rise in HVAC energy use was not explained by weather alone. Schedules, overrides and plant sequencing had drifted over time, and the trend data was not being reviewed consistently.</p>
                             </div>
-                            <div class="case-body">
-                                <h3>[Case Study Title — e.g. Energy Consumption Spike]</h3>
-                                <div class="case-block challenge">
-                                    <h4><i class="fas fa-exclamation-triangle"></i> The Challenge</h4>
-                                    <p>[Describe the issue you faced — what went wrong, the symptoms you observed, and its impact on the building/facility.]</p>
-                                </div>
-                                <div class="case-block solution">
-                                    <h4><i class="fas fa-lightbulb"></i> The Solution</h4>
-                                    <p>[Describe how you diagnosed the root cause and the steps you took to resolve it.]</p>
-                                </div>
-                                <div class="case-block">
-                                    <h4><i class="fas fa-cogs"></i> Techniques Used</h4>
-                                    <div class="case-tags">
-                                        <span class="skill-tag">Technique 1</span>
-                                        <span class="skill-tag">Technique 2</span>
-                                        <span class="skill-tag">Technique 3</span>
-                                    </div>
-                                </div>
-                                <div class="case-outcome">
-                                    <i class="fas fa-chart-line"></i> [Outcome — measurable result, e.g. energy consumption reduced by X%]
+                            <div class="case-block solution">
+                                <h4><i class="fas fa-lightbulb"></i> The Solution</h4>
+                                <p>Compared energy and comfort trends against outside-air conditions and occupancy, found manual overrides and schedule gaps, then applied chiller sequencing, VFD speed optimisation and BMS setpoint fine-tuning with KPI tracking.</p>
+                            </div>
+                            <div class="case-block">
+                                <h4><i class="fas fa-cogs"></i> Techniques Used</h4>
+                                <div class="case-tags">
+                                    <span class="skill-tag">Energy Monitoring</span>
+                                    <span class="skill-tag">Chiller Sequencing</span>
+                                    <span class="skill-tag">VFD Optimisation</span>
                                 </div>
                             </div>
-                            <div class="case-post-footer">
-                                <button type="button" class="case-action case-like" data-card-id="cs-3" aria-label="Like this post">
-                                    <i class="fas fa-heart"></i> <span class="case-like-count">0</span>
-                                </button>
-                                <button type="button" class="case-action case-comment-toggle" data-card-id="cs-3" aria-label="View comments">
-                                    <i class="fas fa-comment"></i> <span class="case-comment-count">0</span>
-                                </button>
-                                <button type="button" class="case-action case-share" aria-label="Share this post">
-                                    <i class="fas fa-share-alt"></i> <span>Share</span>
-                                </button>
-                                <a href="#contact" class="case-read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                            <div class="case-outcome">
+                                <i class="fas fa-chart-line"></i> Identified avoidable overrides and recovered HVAC efficiency while maintaining comfort.
                             </div>
-                            <div class="case-comments" data-comments-for="cs-3" hidden>
-                                <div class="case-comments-list"></div>
-                                <div class="case-comment-form">
-                                    <input type="text" class="case-comment-name" placeholder="Your name" maxlength="30" autocomplete="name" aria-label="Your name">
-                                    <div class="case-comment-input-row">
-                                        <input type="text" class="case-comment-text" placeholder="Write a comment..." maxlength="300" aria-label="Comment text">
-                                        <button type="button" class="case-comment-post" data-card-id="cs-3" aria-label="Post comment"><i class="fas fa-paper-plane"></i></button>
-                                    </div>
+                        </div>
+                        <div class="case-post-footer">
+                            <button type="button" class="case-action case-like" data-card-id="cs-3" aria-label="Like this post">
+                                <i class="fas fa-heart"></i> <span class="case-like-count">0</span>
+                            </button>
+                            <button type="button" class="case-action case-comment-toggle" data-card-id="cs-3" aria-label="View comments">
+                                <i class="fas fa-comment"></i> <span class="case-comment-count">0</span>
+                            </button>
+                            <button type="button" class="case-action case-share" aria-label="Share this post">
+                                <i class="fas fa-share-alt"></i> <span>Share</span>
+                            </button>
+                            <a href="#contact" class="case-read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                        <div class="case-comments" data-comments-for="cs-3" hidden>
+                            <div class="case-comments-list"></div>
+                            <div class="case-comment-form">
+                                <input type="text" class="case-comment-name" placeholder="Your name" maxlength="30" autocomplete="name" aria-label="Your name">
+                                <div class="case-comment-input-row">
+                                    <input type="text" class="case-comment-text" placeholder="Write a comment..." maxlength="300" aria-label="Comment text">
+                                    <button type="button" class="case-comment-post" data-card-id="cs-3" aria-label="Post comment"><i class="fas fa-paper-plane"></i></button>
                                 </div>
                             </div>
                         </div>
-                        <div class="tilt-3d-glow"></div>
                     </div>
 
                     <!-- Case Study 4 -->
-                    <div class="case-card tilt-3d card-glow" data-card-id="cs-4">
-                        <div class="tilt-3d-inner">
-                            <div class="case-post-header">
-                                <div class="case-avatar">SK</div>
-                                <div class="case-author">
-                                    <span class="case-author-name">Eng. Suresh Kumar</span>
-                                    <span class="case-post-date">May 2026 &middot; 5 min read</span>
-                                </div>
-                                <span class="case-tag">MEP</span>
+                    <div class="case-card card-glow" data-card-id="cs-4">
+                        <div class="case-post-header">
+                            <div class="case-avatar">SK</div>
+                            <div class="case-author">
+                                <span class="case-author-name">Eng. Suresh Kumar</span>
+                                <span class="case-post-date">MEP · 5 min read</span>
                             </div>
-                            <div class="case-cover">
-                                <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=700&h=380&fit=crop&q=80" alt="Case study cover" draggable="false">
-                                <span class="case-num">04</span>
+                            <span class="case-tag">MEP</span>
+                        </div>
+                        <div class="case-cover">
+                            <img src="images/work-locations/buildingdepartment2.jpg" alt="MEP plant and pump room" draggable="false">
+                            <span class="case-num">04</span>
+                        </div>
+                        <div class="case-body">
+                            <h3>Pump Failure During Peak Load</h3>
+                            <div class="case-block challenge">
+                                <h4><i class="fas fa-exclamation-triangle"></i> The Challenge</h4>
+                                <p>The duty pump tripped during peak demand and the standby pump did not change over as expected, leaving the system short of redundancy and putting critical services at risk.</p>
                             </div>
-                            <div class="case-body">
-                                <h3>[Case Study Title — e.g. Pump Failure During Peak Load]</h3>
-                                <div class="case-block challenge">
-                                    <h4><i class="fas fa-exclamation-triangle"></i> The Challenge</h4>
-                                    <p>[Describe the issue you faced — what went wrong, the symptoms you observed, and its impact on the building/facility.]</p>
-                                </div>
-                                <div class="case-block solution">
-                                    <h4><i class="fas fa-lightbulb"></i> The Solution</h4>
-                                    <p>[Describe how you diagnosed the root cause and the steps you took to resolve it.]</p>
-                                </div>
-                                <div class="case-block">
-                                    <h4><i class="fas fa-cogs"></i> Techniques Used</h4>
-                                    <div class="case-tags">
-                                        <span class="skill-tag">Technique 1</span>
-                                        <span class="skill-tag">Technique 2</span>
-                                        <span class="skill-tag">Technique 3</span>
-                                    </div>
-                                </div>
-                                <div class="case-outcome">
-                                    <i class="fas fa-chart-line"></i> [Outcome — measurable result, e.g. standby switched, downtime avoided]
+                            <div class="case-block solution">
+                                <h4><i class="fas fa-lightbulb"></i> The Solution</h4>
+                                <p>Switched to the available standby manually, checked the control interlock and VFD/communication status, corrected the changeover logic and added the failure mode to the preventive maintenance checklist with backup documentation.</p>
+                            </div>
+                            <div class="case-block">
+                                <h4><i class="fas fa-cogs"></i> Techniques Used</h4>
+                                <div class="case-tags">
+                                    <span class="skill-tag">Fault Diagnosis</span>
+                                    <span class="skill-tag">Standby Changeover</span>
+                                    <span class="skill-tag">PPM Update</span>
                                 </div>
                             </div>
-                            <div class="case-post-footer">
-                                <button type="button" class="case-action case-like" data-card-id="cs-4" aria-label="Like this post">
-                                    <i class="fas fa-heart"></i> <span class="case-like-count">0</span>
-                                </button>
-                                <button type="button" class="case-action case-comment-toggle" data-card-id="cs-4" aria-label="View comments">
-                                    <i class="fas fa-comment"></i> <span class="case-comment-count">0</span>
-                                </button>
-                                <button type="button" class="case-action case-share" aria-label="Share this post">
-                                    <i class="fas fa-share-alt"></i> <span>Share</span>
-                                </button>
-                                <a href="#contact" class="case-read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                            <div class="case-outcome">
+                                <i class="fas fa-chart-line"></i> Restored redundancy, avoided downtime and strengthened the preventive maintenance routine.
                             </div>
-                            <div class="case-comments" data-comments-for="cs-4" hidden>
-                                <div class="case-comments-list"></div>
-                                <div class="case-comment-form">
-                                    <input type="text" class="case-comment-name" placeholder="Your name" maxlength="30" autocomplete="name" aria-label="Your name">
-                                    <div class="case-comment-input-row">
-                                        <input type="text" class="case-comment-text" placeholder="Write a comment..." maxlength="300" aria-label="Comment text">
-                                        <button type="button" class="case-comment-post" data-card-id="cs-4" aria-label="Post comment"><i class="fas fa-paper-plane"></i></button>
-                                    </div>
+                        </div>
+                        <div class="case-post-footer">
+                            <button type="button" class="case-action case-like" data-card-id="cs-4" aria-label="Like this post">
+                                <i class="fas fa-heart"></i> <span class="case-like-count">0</span>
+                            </button>
+                            <button type="button" class="case-action case-comment-toggle" data-card-id="cs-4" aria-label="View comments">
+                                <i class="fas fa-comment"></i> <span class="case-comment-count">0</span>
+                            </button>
+                            <button type="button" class="case-action case-share" aria-label="Share this post">
+                                <i class="fas fa-share-alt"></i> <span>Share</span>
+                            </button>
+                            <a href="#contact" class="case-read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                        <div class="case-comments" data-comments-for="cs-4" hidden>
+                            <div class="case-comments-list"></div>
+                            <div class="case-comment-form">
+                                <input type="text" class="case-comment-name" placeholder="Your name" maxlength="30" autocomplete="name" aria-label="Your name">
+                                <div class="case-comment-input-row">
+                                    <input type="text" class="case-comment-text" placeholder="Write a comment..." maxlength="300" aria-label="Comment text">
+                                    <button type="button" class="case-comment-post" data-card-id="cs-4" aria-label="Post comment"><i class="fas fa-paper-plane"></i></button>
                                 </div>
                             </div>
                         </div>
-                        <div class="tilt-3d-glow"></div>
                     </div>
 
                 </div>
@@ -1093,91 +1031,70 @@
 
     <!-- ========== SERVICES + CONTACT SECTION ========== -->
     <section id="services" class="section services">
-        <div class="section-bg-icons">
-            <div class="bg-icon"><i class="fas fa-drafting-compass"></i></div>
-            <div class="bg-icon"><i class="fas fa-temperature-low"></i></div>
-            <div class="bg-icon"><i class="fas fa-network-wired"></i></div>
-            <div class="bg-icon"><i class="fas fa-search-dollar"></i></div>
-            <div class="bg-icon"><i class="fas fa-tools"></i></div>
-            <div class="bg-icon"><i class="fas fa-lightbulb"></i></div>
-            <div class="bg-icon"><i class="fas fa-wind"></i></div>
-            <div class="bg-icon"><i class="fas fa-fan"></i></div>
-            <div class="bg-icon"><i class="fas fa-water"></i></div>
-            <div class="bg-icon"><i class="fas fa-bolt"></i></div>
-            <div class="bg-icon"><i class="fas fa-solar-panel"></i></div>
-            <div class="bg-icon"><i class="fas fa-plug"></i></div>
-        </div>
         <div class="container">
             <div class="sc-subsection">
-                <p class="section-tag center">What I Do</p>
-                <h2 class="section-title center">My Services</h2>
+                <div class="section-head center">
+                    <div>
+                        <p class="section-tag center">10 / What I Do</p>
+                        <h2 class="section-title center">My Services</h2>
+                    </div>
+                </div>
                 <div class="services-grid">
-                    <div class="service-card tilt-3d card-glow anim-scroll fade-up" style="--d:0s">
-                        <div class="tilt-3d-inner">
-                            <div class="service-icon"><i class="fas fa-drafting-compass"></i></div>
-                            <h3>Facility Management</h3>
-                            <p>Integrated building management and 24/7 facility services for large-scale healthcare and commercial environments.</p>
-                        </div>
-                        <div class="tilt-3d-glow"></div>
+                    <div class="service-card card-glow anim-scroll fade-up" style="--d:0s">
+                        <div class="service-icon"><i class="fas fa-brain"></i></div>
+                        <h3>BMS Operations &amp; Configuration</h3>
+                        <p>Operating, configuring and optimising Johnson Controls Metasys / FX platforms — alarms, graphics, logic sequences, trend logs, backups and documentation.</p>
                     </div>
-                    <div class="service-card tilt-3d card-glow anim-scroll fade-up" style="--d:0.1s">
-                        <div class="tilt-3d-inner">
-                            <div class="service-icon"><i class="fas fa-brain"></i></div>
-                            <h3>BMS / IBMS Operations</h3>
-                            <p>Operation and monitoring of BMS platforms managing 10,000+ data points across HVAC, electrical, fire, CCTV and access control.</p>
-                        </div>
-                        <div class="tilt-3d-glow"></div>
+                    <div class="service-card card-glow anim-scroll fade-up" style="--d:0.05s">
+                        <div class="service-icon"><i class="fas fa-network-wired"></i></div>
+                        <h3>ELV System Integration</h3>
+                        <p>Integrating and maintaining connections across HVAC, lighting, fire alarm, access control, CCTV and energy metering systems.</p>
                     </div>
-                    <div class="service-card tilt-3d card-glow anim-scroll fade-up" style="--d:0.2s">
-                        <div class="tilt-3d-inner">
-                            <div class="service-icon"><i class="fas fa-network-wired"></i></div>
-                            <h3>Smart Building Automation</h3>
-                            <p>BACnet, Modbus, KNX and SCADA integration, IoT-BMS connectivity and predictive maintenance solutions.</p>
-                        </div>
-                        <div class="tilt-3d-glow"></div>
+                    <div class="service-card card-glow anim-scroll fade-up" style="--d:0.1s">
+                        <div class="service-icon"><i class="fas fa-drafting-compass"></i></div>
+                        <h3>Facility Management</h3>
+                        <p>Integrated building management and 24/7 facility services for large-scale healthcare and commercial environments.</p>
                     </div>
-                    <div class="service-card tilt-3d card-glow anim-scroll fade-up" style="--d:0.3s">
-                        <div class="tilt-3d-inner">
-                            <div class="service-icon"><i class="fas fa-temperature-low"></i></div>
-                            <h3>HVAC Systems</h3>
-                            <p>Operation and optimization of chillers, AHUs, FCUs, cooling towers, VFDs and VAV systems.</p>
-                        </div>
-                        <div class="tilt-3d-glow"></div>
+                    <div class="service-card card-glow anim-scroll fade-up" style="--d:0.15s">
+                        <div class="service-icon"><i class="fas fa-temperature-low"></i></div>
+                        <h3>HVAC Systems</h3>
+                        <p>Operation and optimisation of chillers, AHUs, FCUs, cooling towers, VFDs and VAV systems.</p>
                     </div>
-                    <div class="service-card tilt-3d card-glow anim-scroll fade-up" style="--d:0.4s">
-                        <div class="tilt-3d-inner">
-                            <div class="service-icon"><i class="fas fa-search-dollar"></i></div>
-                            <h3>Energy Optimization</h3>
-                            <p>Energy monitoring, auditing and efficiency improvements across building services with KPI tracking.</p>
-                        </div>
-                        <div class="tilt-3d-glow"></div>
+                    <div class="service-card card-glow anim-scroll fade-up" style="--d:0.2s">
+                        <div class="service-icon"><i class="fas fa-search-dollar"></i></div>
+                        <h3>Energy Optimisation &amp; KPIs</h3>
+                        <p>Energy monitoring, trend analysis and efficiency improvements across building services with technical reporting in Excel and Power BI.</p>
                     </div>
-                    <div class="service-card tilt-3d card-glow anim-scroll fade-up" style="--d:0.5s">
-                        <div class="tilt-3d-inner">
-                            <div class="service-icon"><i class="fas fa-tools"></i></div>
-                            <h3>Preventive Maintenance</h3>
-                            <p>Scheduled preventive, corrective and emergency maintenance across HVAC, MEP and building systems with SLA compliance.</p>
-                        </div>
-                        <div class="tilt-3d-glow"></div>
+                    <div class="service-card card-glow anim-scroll fade-up" style="--d:0.25s">
+                        <div class="service-icon"><i class="fas fa-tools"></i></div>
+                        <h3>Preventive Maintenance</h3>
+                        <p>Preventive, corrective and emergency maintenance across HVAC, MEP and building systems with SLA and HSE compliance.</p>
                     </div>
-                    <div class="service-card tilt-3d card-glow anim-scroll fade-up" style="--d:0.6s">
-                        <div class="tilt-3d-inner">
-                            <div class="service-icon"><i class="fas fa-database"></i></div>
-                            <h3>Critical Facilities &amp; Data Center MEP</h3>
-                            <p>MEP design support and operations knowledge for data centers and critical facilities — precision cooling (CRAC/CRAH), containment strategies, redundancy (N+1/2N), and DCIM-BMS integration for 24/7 uptime.</p>
-                        </div>
-                        <div class="tilt-3d-glow"></div>
+                    <div class="service-card card-glow anim-scroll fade-up" style="--d:0.3s">
+                        <div class="service-icon"><i class="fas fa-clipboard-check"></i></div>
+                        <h3>Commissioning &amp; Technical Reviews</h3>
+                        <p>Leading technical reviews, supporting BMS commissioning, evaluating vendor submittals, as-built drawings and compliance with company standards.</p>
+                    </div>
+                    <div class="service-card card-glow anim-scroll fade-up" style="--d:0.35s">
+                        <div class="service-icon"><i class="fas fa-database"></i></div>
+                        <h3>Critical Facilities &amp; Data Center MEP</h3>
+                        <p>MEP operations knowledge for critical facilities — precision cooling (CRAC/CRAH), containment, redundancy (N+1/2N) and DCIM-BMS integration.</p>
                     </div>
                 </div>
             </div>
 
             <!-- CONTACT SUB-SECTION -->
             <div id="contact" class="sc-subsection">
-                <p class="section-tag center">Get In Touch</p>
-                <h2 class="section-title center">Contact Me</h2>
+                <div class="section-head center">
+                    <div>
+                        <p class="section-tag center">11 / Get In Touch</p>
+                        <h2 class="section-title center">Contact Me</h2>
+                    </div>
+                </div>
                 <div class="contact-grid">
                     <div class="contact-info anim-scroll fade-left">
-                        <a class="contact-card" href="https://mail.google.com/mail/?view=cm&fs=1&to=k.sureshkumar199920@gmail.com&su=Hello%20Suresh%20Kumar" target="_blank" rel="noopener" title="Send an email">
+                        <p class="contact-intro">I work where mechanical systems, controls and daily operations meet — currently working as a BMS &amp; ELV Engineer in Riyadh with Johnson Controls Metasys/FX, plus earlier BMS operations experience in a 24/7 hospital facility. Open to BMS, ELV, MEP and building services opportunities across the GCC.</p>
+                        <a class="contact-card" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=k.sureshkumar199920@gmail.com&amp;su=Hello%20Suresh%20Kumar" target="_blank" rel="noopener" title="Send an email">
                             <div class="contact-icon"><i class="fas fa-envelope"></i></div>
                             <div>
                                 <h4>Email</h4>
@@ -1191,7 +1108,7 @@
                                 <p>+966 57 857 5624</p>
                             </div>
                         </div>
-                        <a class="contact-card" href="https://www.google.com/maps/search/?api=1&query=Riyadh%2C+Saudi+Arabia" target="_blank" rel="noopener" title="Open location in Google Maps">
+                        <a class="contact-card" href="https://www.google.com/maps/search/?api=1&amp;query=Riyadh%2C+Saudi+Arabia" target="_blank" rel="noopener" title="Open location in Google Maps">
                             <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
                             <div>
                                 <h4>Location</h4>
@@ -1218,7 +1135,7 @@
                         <div class="form-group">
                             <textarea id="message" rows="5" placeholder="Your Message" required></textarea>
                         </div>
-                        <button type="submit" class="btn btn-primary btn-3d btn-full">Send Message <i class="fas fa-paper-plane"></i></button>
+                        <button type="submit" class="btn btn-primary btn-full">Send Message <i class="fas fa-paper-plane"></i></button>
                     </form>
                 </div>
             </div>
@@ -1228,21 +1145,21 @@
     <!-- ========== FOOTER ========== -->
     <footer class="footer">
         <div class="container">
-            <a href="#home" class="footer-logo">SK<span>.</span></a>
+            <a href="#home" class="footer-logo"><span class="logo-mark">S</span> Eng. Sureshkumar</a>
             <ul class="footer-links">
                 <li><a href="#home">Home</a></li>
                 <li><a href="#about">About</a></li>
                 <li><a href="#education">Education</a></li>
                 <li><a href="#experience">Experience</a></li>
                 <li><a href="#certifications">Certifications</a></li>
-                <li><a href="#memberships">Memberships &amp; Languages</a></li>
+                <li><a href="#memberships">Memberships</a></li>
                 <li><a href="#contact">Contact</a></li>
             </ul>
             <div class="footer-social">
                 <a href="https://www.linkedin.com/in/sureshkumar-k-86106a345/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
                 <a href="https://github.com/Suresh199920" target="_blank" rel="noopener" aria-label="GitHub"><i class="fab fa-github"></i></a>
             </div>
-            <p class="footer-copy">&copy; 2026 Suresh Kumar K. All rights reserved.</p>
+            <p class="footer-copy">&copy; 2026 Eng. Sureshkumar. All rights reserved.</p>
         </div>
     </footer>
 
@@ -1259,7 +1176,7 @@
             </div>
             <h3 class="ty-title">Thank You For Your Attention</h3>
             <p class="ty-sub" id="tySub">Your details have been received. I will get back to you as soon as possible.</p>
-            <button class="btn btn-primary btn-3d" onclick="closeThankYou()">Close</button>
+            <button class="btn btn-primary" onclick="closeThankYou()">Close</button>
         </div>
     </div>
 
@@ -1291,14 +1208,14 @@
                 </div>
                 <div class="form-group">
                     <select id="vPurpose" required>
-                        <option value="" disabled selected>I'm interested in...</option>
+                        <option value="" disabled selected>I&rsquo;m interested in...</option>
                         <option value="Hiring">Hiring for a project</option>
                         <option value="Consulting">Consulting / BMS-HVAC services</option>
                         <option value="Collaboration">Business collaboration</option>
                         <option value="Other">Other</option>
                     </select>
                 </div>
-                <button type="submit" class="btn btn-primary btn-3d btn-full"><i class="fas fa-unlock-alt"></i> Unlock Access</button>
+                <button type="submit" class="btn btn-primary btn-full"><i class="fas fa-unlock-alt"></i> Unlock Access</button>
                 <p class="unlock-note"><i class="fas fa-shield-alt"></i> Your details are used only to contact you. No spam, ever.</p>
             </form>
         </div>
@@ -1317,15 +1234,15 @@
                 <button class="ai-chat-close" onclick="toggleChat(false)"><i class="fas fa-times"></i></button>
             </div>
             <div class="ai-chat-body" id="aiChatBody">
-                <div class="ai-msg ai-bot">Hello! I'm SK AI — the virtual assistant for Eng. Suresh Kumar. Ask me about his experience, skills, projects, services, certifications, or how to download the resume. I can also answer in a conversational way.</div>
+                <div class="ai-msg ai-bot">Hello! I&rsquo;m SK AI — the virtual assistant for Eng. Sureshkumar. Ask me about his experience, skills, projects, services, certifications, or how to download the resume.</div>
             </div>
             <div class="ai-chips" id="chatQuickReplies"></div>
             <div class="ai-chat-input">
                 <input type="text" id="aiChatInput" placeholder="Type your question..." autocomplete="off">
-                <button onclick="sendChat()"><i class="fas fa-paper-plane"></i></button>
+                <button onclick="sendChat()" aria-label="Send message"><i class="fas fa-paper-plane"></i></button>
             </div>
         </div>
-        <button class="ai-chat-toggle" onclick="toggleChat()">
+        <button class="ai-chat-toggle" onclick="toggleChat()" aria-label="Open AI assistant">
             <i class="fas fa-comment-dots"></i>
             <span class="ai-toggle-pulse"></span>
         </button>
