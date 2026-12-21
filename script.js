@@ -297,12 +297,22 @@ document.addEventListener('DOMContentLoaded', () => {
     ];
     const typingEl = document.getElementById('typingText');
     let roleIndex = 0;
-    let charIdx = 0;
-    let isDeleting = false;
+    let charIdx = roles[0].length;
+    let isDeleting = true;
     let typeSpeed = 80;
+    let firstRun = true;
 
     function startTypingRole() {
         const currentRole = roles[roleIndex];
+
+        if (firstRun) {
+            firstRun = false;
+            typingEl.textContent = currentRole;
+            charIdx = currentRole.length;
+            isDeleting = true;
+            setTimeout(startTypingRole, 2200);
+            return;
+        }
 
         if (isDeleting) {
             typingEl.textContent = currentRole.substring(0, charIdx - 1);
@@ -702,7 +712,7 @@ document.addEventListener('DOMContentLoaded', () => {
         },
         {
             name: 'company', words: ['company', 'employer', 'awtad', 'al habib', 'habib', 'hospital', 'sahafah', 'medical group', 'where does he work'],
-            reply: `He currently works at Awtad in Riyadh as ${FACTS.role}, operating and configuring Johnson Controls Metasys / FX BMS and integrated ELV systems. Earlier he worked at Dr. Sulaiman Al Habib Medical Group as BMS (Operation & Technical) Lead, managing ${FACTS.points} with ${FACTS.team} and maintaining ${FACTS.uptime}.`
+            reply: `He currently works at Awtad in Riyadh as BMS & ELV Engineer, operating and configuring Johnson Controls Metasys / FX BMS and integrated ELV systems. Earlier he worked at Dr. Sulaiman Al Habib Medical Group as BMS (Operation & Technical) Lead, managing ${FACTS.points} with ${FACTS.team} and maintaining ${FACTS.uptime}.`
         },
         {
             name: 'availability', words: ['available', 'availability', 'open to', 'looking for', 'seeking', 'job', 'position', 'vacancy', 'opportunity', 'recruiting', 'apply'],
