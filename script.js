@@ -241,7 +241,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const introTitle = document.querySelector('.intro-title');
     const introLoader = document.querySelector('.intro-loader');
     const welcomeText = 'Welcome to My Portfolio';
-    const nameText = 'Eng. Suresh Kumar';
+    const nameText = 'Eng. Sureshkumar';
     let charIndex = 0;
 
     // Start: show only welcome
@@ -442,7 +442,7 @@ document.addEventListener('DOMContentLoaded', () => {
     // ========== PORTFOLIO MODAL ==========
     const projectsData = {
         'project0': {
-            title: 'BMS & ELV Engineering — Awtad',
+            title: 'BMS & ELV Engineering - Riyadh',
             description: 'Operating, configuring and optimising Building Management Systems based on Johnson Controls technology (Metasys / FX) and integrated subsystems. Monitoring alarms, graphics, logic sequences and trend logs; integrating HVAC, lighting, fire alarm, access control and energy metering; planning system upgrades and network reliability improvements; supporting technical reviews and commissioning; analysing data for energy optimisation; preparing technical reports and KPIs; and training maintenance and operations teams.',
             image: 'images/about-work.jpg',
             tags: ['BMS & ELV', 'Johnson Controls Metasys / FX', 'BACnet · Modbus · KNX · OPC', 'Energy Optimisation']
@@ -549,8 +549,8 @@ document.addEventListener('DOMContentLoaded', () => {
         apiKey: '',
         model: 'gemini-2.0-flash',
         systemPrompt: [
-            "You are SK AI, the friendly virtual assistant for Eng. Suresh Kumar, a BMS & ELV Engineer and MEP engineer based in Riyadh, Saudi Arabia.",
-            "Key facts: 4+ years of experience in MEP, BMS, ELV and building services; currently BMS & ELV Engineer at Awtad in Riyadh, working with Johnson Controls Metasys / FX across HVAC, lighting, fire alarm, access control and energy metering.",
+            "You are SK AI, the friendly virtual assistant for Eng. Sureshkumar, a BMS & ELV Engineer and MEP engineer based in Riyadh, Saudi Arabia.",
+            "Key facts: 4+ years of experience in MEP, BMS, ELV and building services; currently BMS & ELV Engineer in Riyadh, working with Johnson Controls Metasys / FX across HVAC, lighting, fire alarm, access control and energy metering.",
             "Current role detail: operating, configuring and optimising the company's BMS (Johnson Controls Metasys / FX) and integrated subsystems; monitoring alarms, graphics, logic sequences and trend logs; integrating and maintaining connections across HVAC, lighting, fire alarm, access control and energy metering; troubleshooting hardware, software and communication issues; planning system upgrades, network reliability improvements, preventive maintenance, backups and documentation; leading technical reviews and commissioning support; evaluating vendor submittals and as-built drawings; analysing data and trends for energy optimisation; preparing technical reports and KPIs; training maintenance and operations teams.",
             "Earlier experience: BMS (Operation & Technical) Lead at Dr. Sulaiman Al Habib Medical Group, Riyadh (Jun 2024 - 2026), managing 10,000+ BMS points, a team of five technicians and 99.5%+ availability in a 24/7 hospital; Assistant Electrical Engineer at New Solar, Colombo (Sep-Nov 2023); MEP Engineering Intern at Department of Buildings, Batticaloa (Feb-Aug 2023); Assistant Electrical Engineer at Keells Consultants, Colombo (Mar-Nov 2022); Site Supervisor at BPPE, Jaffna (Mar-Oct 2021).",
             "Expertise: Johnson Controls Metasys / FX, BMS/IBMS, ELV systems, HVAC & mechanical systems (chillers, AHUs, FCUs, cooling towers, VFDs, VAV), lighting control, fire alarm, access control, CCTV, energy metering, BACnet IP/MSTP, Modbus RTU/TCP, KNX, OPC, SCADA, CAFM, Metasys UI, Power BI, Excel, AutoCAD, plus critical facilities MEP knowledge (precision cooling CRAC/CRAH, containment, N+1/2N redundancy, DCIM-BMS integration).",
@@ -558,7 +558,7 @@ document.addEventListener('DOMContentLoaded', () => {
             "Memberships: Engineering Council, Sri Lanka (ECSL) Member (Eng. Tech); ASHRAE Student/Associate Member; KNX Association Community Member; Skill Passport - TVEC, Sri Lanka.",
             "Certifications: BACnet Basics, BACnet Cybersecurity, ETS6 eCampus - KNX, Safety & Health for Engineers, Project Management, Machine Learning for Engineers, Facility Manager's Guide to BAS.",
             "Languages: Tamil (Native), English (Professional), Hindi (Conversational), Arabic (Basic), Sinhala (Conversational).",
-            "Contact: k.sureshkumar199920@gmail.com, +966 57 857 5624.",
+            "Contact: k.sureshkumar199920@gmail.com.",
             "Resume: available for download via the Resume button on the site (a short form must be filled first).",
             "He is open to BMS, ELV, MEP and building services opportunities across Saudi Arabia, the UAE, and the GCC.",
             "Answer conversationally, be concise and helpful, reply in the same language the user writes in, and never invent facts beyond the above."
@@ -584,7 +584,7 @@ document.addEventListener('DOMContentLoaded', () => {
     window.resetChat = function() {
         chatHistory = [];
         if (chatBody) chatBody.innerHTML = '';
-        appendChatMsg("Conversation cleared. Ask me anything about Eng. Suresh Kumar!", 'bot');
+        appendChatMsg("Conversation cleared. Ask me anything about Eng. Sureshkumar!", 'bot');
     };
 
     function appendChatMsg(text, sender) {
@@ -607,7 +607,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // ----- Quick reply chips -----
     const QUICK_QUESTIONS = [
-        'Who is Suresh Kumar?',
+        'Who is Sureshkumar?',
         'What is his experience?',
         'Technical skills?',
         'Education & certifications?',
@@ -633,12 +633,11 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // ----- Offline NLP engine (works without an API key) -----
     const FACTS = {
-        name: 'Eng. Suresh Kumar (Sureshkumar K)',
+        name: 'Eng. Sureshkumar',
         title: 'BMS & ELV Engineer / MEP Engineer',
         location: 'Riyadh, Saudi Arabia',
         email: 'k.sureshkumar199920@gmail.com',
-        phone: '+966 57 857 5624',
-        role: 'BMS & ELV Engineer at Awtad',
+        role: 'BMS & ELV Engineer in Riyadh',
         years: '4+ years',
         team: 'a team of five technicians',
         points: '10,000+ BMS monitoring points',
@@ -684,7 +683,7 @@ document.addEventListener('DOMContentLoaded', () => {
         },
         {
             name: 'projects', words: ['project', 'portfolio', 'work collection', 'achievements', 'accomplishments', 'case study', 'delivered'],
-            reply: `His key projects include: (1) BMS & ELV Engineering at Awtad — Johnson Controls Metasys / FX configuration, integrations, commissioning support and energy optimisation, (2) Healthcare IBMS Operations at Dr. Sulaiman Al Habib Medical Group — 10,000+ BMS points at 99.5%+ uptime, (3) Government Building MEP Projects for the Department of Buildings, Sri Lanka, (4) Solar PV Installations with New Solar, and (5) an HVAC Energy Optimization research project on smart control strategies. You can browse the full collection on Google Drive after unlocking it in the Portfolio section.`
+            reply: `His key projects include: (1) BMS & ELV Engineering in Riyadh — Johnson Controls Metasys / FX configuration, integrations, commissioning support and energy optimisation, (2) Healthcare IBMS Operations at Dr. Sulaiman Al Habib Medical Group — 10,000+ BMS points at 99.5%+ uptime, (3) Government Building MEP Projects for the Department of Buildings, Sri Lanka, (4) Solar PV Installations with New Solar, and (5) an HVAC Energy Optimization research project on smart control strategies. You can browse the full collection on Google Drive after unlocking it in the Portfolio section.`
         },
         {
             name: 'services', words: ['service', 'offer', 'consult', 'provide', 'what does he do for hire', 'hire him', 'freelance'],
@@ -699,8 +698,8 @@ document.addEventListener('DOMContentLoaded', () => {
             reply: `Certifications include BACnet Basics, BACnet Cybersecurity, ETS6 eCampus - KNX, Safety & Health for Engineers, and Project Management Webinar. He's also an ASHRAE Student/Associate Member and a KNX Association Community Member.`
         },
         {
-            name: 'contact', words: ['contact', 'email', 'phone', 'number', 'reach', 'call', 'mobile', 'whatsapp', 'message', 'connect with him', 'get in touch'],
-            reply: `You can reach him at ${FACTS.email} or ${FACTS.phone}. You can also use the contact form at the bottom of the page — he usually replies quickly.`
+            name: 'contact', words: ['contact', 'email', 'reach', 'message', 'connect with him', 'get in touch'],
+            reply: `You can reach him at ${FACTS.email}. You can also use the contact form at the bottom of the page — he usually replies quickly.`
         },
         {
             name: 'location', words: ['location', 'based', 'address', 'city', 'country', 'riyadh', 'saudi', 'gcc', 'uae', 'relocate', 'where is he', 'where does he live'],
@@ -711,8 +710,8 @@ document.addEventListener('DOMContentLoaded', () => {
             reply: `He speaks Tamil (native), English (professional working proficiency), Hindi (conversational), Sinhala (conversational), and basic Arabic.`
         },
         {
-            name: 'company', words: ['company', 'employer', 'awtad', 'al habib', 'habib', 'hospital', 'sahafah', 'medical group', 'where does he work'],
-            reply: `He currently works at Awtad in Riyadh as BMS & ELV Engineer, operating and configuring Johnson Controls Metasys / FX BMS and integrated ELV systems. Earlier he worked at Dr. Sulaiman Al Habib Medical Group as BMS (Operation & Technical) Lead, managing ${FACTS.points} with ${FACTS.team} and maintaining ${FACTS.uptime}.`
+            name: 'company', words: ['company', 'employer', 'al habib', 'habib', 'hospital', 'sahafah', 'medical group', 'where does he work'],
+            reply: `He currently works in Riyadh as BMS & ELV Engineer, operating and configuring Johnson Controls Metasys / FX BMS and integrated ELV systems. Earlier he worked at Dr. Sulaiman Al Habib Medical Group as BMS (Operation & Technical) Lead, managing ${FACTS.points} with ${FACTS.team} and maintaining ${FACTS.uptime}.`
         },
         {
             name: 'availability', words: ['available', 'availability', 'open to', 'looking for', 'seeking', 'job', 'position', 'vacancy', 'opportunity', 'recruiting', 'apply'],
@@ -729,7 +728,7 @@ document.addEventListener('DOMContentLoaded', () => {
     ];
 
     const GREETINGS = [
-        'Hello! Great to see you here. Ask me anything about Eng. Suresh Kumar — experience, skills, projects, or how to download the resume.',
+        'Hello! Great to see you here. Ask me anything about Eng. Sureshkumar - experience, skills, projects, or how to download the resume.',
         'Hi there! I\'m SK AI, Suresh\'s virtual assistant. What would you like to know about him?'
     ];
     const THANKS = [
@@ -785,7 +784,7 @@ document.addEventListener('DOMContentLoaded', () => {
             return GREETINGS[Math.floor(Math.random() * GREETINGS.length)];
         }
         if (/\b(how are you|how r u|how is it going|how do you do|how's it going)\b/.test(norm)) {
-            return "I'm running great! Thanks for asking. How can I help you learn more about Eng. Suresh Kumar?";
+            return "I'm running great! Thanks for asking. How can I help you learn more about Eng. Sureshkumar?";
         }
         if (/\b(thanks|thank you|thx|thankful|appreciate|great help|that helped)\b/.test(norm)) {
             return THANKS[Math.floor(Math.random() * THANKS.length)];
@@ -794,10 +793,10 @@ document.addEventListener('DOMContentLoaded', () => {
             return BYES[Math.floor(Math.random() * BYES.length)];
         }
         if (/\b(help|what can you do|what do you do|options|commands|capabilit|how do you work|what should i ask)\b/.test(norm)) {
-            return "I can answer questions about Eng. Suresh Kumar — his experience, technical skills, education, certifications, projects, services, contact details, and resume. Try one of the quick questions above, or just ask me naturally!";
+            return "I can answer questions about Eng. Sureshkumar — his experience, technical skills, education, certifications, projects, services, contact details, and resume. Try one of the quick questions above, or just ask me naturally!";
         }
         if (/\b(who are you|your name|what are you|about you)\b/.test(norm) && !/\b(suresh|kumar|engineer)\b/.test(norm)) {
-            return "I'm SK AI, the virtual assistant of Eng. Suresh Kumar. I help visitors learn about his profile, skills, and projects — and I even have an advanced AI mode when enabled. Ask me anything about him!";
+            return "I'm SK AI, the virtual assistant of Eng. Sureshkumar. I help visitors learn about his profile, skills, and projects — and I even have an advanced AI mode when enabled. Ask me anything about him!";
         }
 
         // Follow-up on previous topic (only when no new topic is detected)

@@ -572,16 +572,16 @@ iframe { border: 0; }
 .hero-name {
     font-family: var(--font-display);
     font-weight: 800;
-    font-size: clamp(4.6rem, 11vw, 9rem);
-    line-height: 0.84;
-    letter-spacing: -0.055em;
+    font-size: clamp(3rem, 7.2vw, 6.4rem);
+    line-height: 0.92;
+    letter-spacing: -0.05em;
     color: var(--ink);
     margin-bottom: 28px;
 }
 
 .hero-name-line,
 .hero-name-accent {
-    display: block;
+    display: inline;
 }
 
 .hero-name-accent {
@@ -2992,7 +2992,7 @@ a.contact-card:hover h4 { color: var(--panel-muted); }
     .section-folio { display: none; }
     .hero { padding-top: calc(var(--nav-h) + 42px); padding-bottom: 64px; }
     .hero-masthead { flex-direction: column; align-items: flex-start; gap: 6px; }
-    .hero-name { font-size: clamp(3.8rem, 18vw, 5.6rem); }
+    .hero-name { font-size: clamp(2.55rem, 11.5vw, 4.2rem); }
     .hero-stats { grid-template-columns: 1fr; }
     .hero-stats > div { padding: 13px 0; }
     .hero-stats > div + div { padding-left: 0; border-left: 0; border-top: 1px solid var(--line); }
